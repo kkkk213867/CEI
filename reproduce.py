@@ -192,7 +192,8 @@ def main():
             extra = []
             for fold in range(5):
                 for flag, directory in [('--old', 'original_direct'), ('--new', source)]:
-                    paths = ','.join(f'results/{directory}/chemistry/fold{fold}_seed{s}/predictions.parquet' for s in SEEDS)
+                    # The released external CEI/previous scores were locked at seed 11.
+                    paths = f'results/{directory}/chemistry/fold{fold}_seed11/predictions.parquet'
                     extra += [flag, f'{fold}={paths}']
             run(script('evaluate_bindingdb.py', *base, '--external-pairs', 'results/bindingdb/replicated_pairs.parquet',
                 '--output-dir', 'results/'+dest, '--bootstrap', a.replicates, *extra), a)

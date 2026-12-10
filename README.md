@@ -89,11 +89,13 @@ for independent metric verification.
 |:--|:--:|:--:|:--:|
 | Chemical-cycle holdout, mean of 15 runs | 0.20478 | 0.11031 | 0.01771 |
 | Forward time, mean of 3 seeds | 0.05441 | 0.03514 | 0.02521 |
-| BindingDB, locked fold/seed scoring | 0.20502 | 0.12149 | 0.01564 |
+| BindingDB, locked external scoring | 0.20502 | 0.12149 | 0.01564 |
 
 AP is average precision. Mean run AP and AP from pooled, seed-averaged
 predictions are distinct estimands. Forward-time evaluation shares one test
 period across seeds; document-block uncertainty accompanies its scores.
+The external CEI/previous scores use seed 11 across all five chemical folds;
+the external GraphCliff scores average seeds 11, 23 and 37 within each fold.
 See [experiment details](docs/REPRODUCIBILITY.md),
 [data reconstruction](docs/DATA.md), [release validation](docs/VALIDATION.md),
 and [third-party attribution](THIRD_PARTY.md).

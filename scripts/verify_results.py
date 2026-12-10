@@ -45,13 +45,28 @@ def main():
     external=pd.read_parquet(ROOT/'results/graphcliff_summary/bindingdb_graphcliff_predictions.parquet')
     for row in pd.read_csv(ROOT/'results/graphcliff_summary/bindingdb_metrics.csv').itertuples(index=False):
         assert np.isclose(average_precision_score(external.label,external[row.model]),row.average_precision,atol=1e-12)
+    keys=['chem_key','endpoint','target_a','target_b','fold']
+    for source,dest,predcol,outcol in [
+        ('cei','bindingdb_cei','pair_edit_logodds','relational_logodds'),
+        ('original_direct','bindingdb_cei','direct_symmetric_full','old_direct'),
+        ('previous','bindingdb_previous','pair_edit_logodds','relational_logodds')]:
+        parts=[]
+        for fold in range(5):
+            part=pd.read_parquet(ROOT/f'results/{source}/chemistry/fold{fold}_seed11/predictions.parquet')
+            part['fold']=fold;parts.append(part)
+        frozen=pd.concat(parts).groupby(keys,as_index=False)[[predcol]].mean()
+        saved=pd.read_parquet(ROOT/f'results/{dest}/external_predictions.parquet')
+        joined=saved.merge(frozen,on=keys,validate='many_to_one')
+        assert len(joined)==len(saved)
+        np.testing.assert_array_equal(joined[outcol].to_numpy(),joined[predcol].to_numpy())
     panel=pd.read_parquet(ROOT/'data/processed/panel_benchmark/panel_benchmark.parquet')
     assert panel.groupby('chem_key').fold_chemistry.nunique().eq(1).all()
     assert len(panel)==140003 and panel.chem_key.nunique()==48246
     pairs=pd.read_parquet(ROOT/'results/cycle_audit/same_document_cross_target_pairs.parquet')
     assert len(pairs)==108842
     print(json.dumps({'status':'passed','checksums':len(inventory),'metric_rows':count,
-        'unified_runs':len(expected),'bindingdb_models':3,'chemical_fold_assignment':'consistent'}))
+        'unified_runs':len(expected),'bindingdb_models':3,'locked_external_score_sources':'exactly_matched',
+        'chemical_fold_assignment':'consistent'}))
 
 
 if __name__=='__main__':main()

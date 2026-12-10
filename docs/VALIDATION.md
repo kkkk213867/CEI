@@ -6,6 +6,8 @@ The exported code and scientific files were checked before publication:
 - **662** saved model/metric rows were recomputed from predictions for AP and ROC AUC.
 - All **54** unified-comparison run records and the three BindingDB model AP
   values matched the released tables.
+- The locked external CEI, previous-relation and original-direct score vectors
+  matched their five-fold seed-11 prediction sources exactly.
 - Chemical folds assign each complete cycle to exactly one fold.
 - Cycle-orientation checks passed for all eight square symmetries and detected
   an invalid alternative diagonal.

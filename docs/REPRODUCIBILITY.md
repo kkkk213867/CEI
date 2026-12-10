@@ -25,8 +25,9 @@ training-partition label during full evaluation.
   the same time test set.
 - Each noise threshold uses only the corresponding training partition.
 - BindingDB records exclude ChEMBL imports and overlapping ChEMBL source
-  documents. Scoring assigns cycles to their chemical-fold models and averages
-  the three fixed seeds. External activities construct evaluation labels;
+  documents. Locked CEI, previous-model and original-direct scores use **seed 11**
+  across the five chemical-fold models. GraphCliff external scores average the
+  three fixed seeds within each fold. External activities construct evaluation labels;
   they do not enter model training or features.
 - GraphCliff regression reconstructs the event score from activity predictions.
   GraphCliff-Direct uses the same permitted event labels and target context.
