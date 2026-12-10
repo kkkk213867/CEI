@@ -1,0 +1,13 @@
+{
+  "ap_delta_ci95": [
+    -0.0006093127349619471,
+    0.022722185798754065
+  ],
+  "ap_delta_positive_fraction": 0.9672,
+  "ap_delta_relational_vs_old": 0.010562117304998092,
+  "bootstrap_replicates": 10000,
+  "documents": 128,
+  "positives": 1358,
+  "rows": 84104,
+  "unique_cycle_target_pairs": 52474
+}

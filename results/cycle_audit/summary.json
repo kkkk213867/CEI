@@ -1,0 +1,26 @@
+{
+  "noise_qualified_reversal_pairs": 1755,
+  "noise_qualified_unique_chemistries": 1253,
+  "noise_qualified_vertex_disjoint_pairs": 334,
+  "same_document_cross_target_pairs": 108842,
+  "same_document_documents": 161,
+  "same_document_panel_rows": 470670,
+  "same_document_unique_chemistries": 48246,
+  "same_target_empirical_thresholds": {
+    "IC50": {
+      "median_abs_delta_eta": 0.0,
+      "n_pairs": 54980,
+      "q95_abs_delta_eta": 0.4360014190000001,
+      "q99_abs_delta_eta": 1.0799493541799998
+    },
+    "Ki": {
+      "median_abs_delta_eta": 0.0,
+      "n_pairs": 12783,
+      "q95_abs_delta_eta": 0.4098781816000005,
+      "q99_abs_delta_eta": 1.1788010368800037
+    }
+  },
+  "strong_reversal_tau_0_5_pairs": 1813,
+  "top_document_share_of_qualified": 0.13447293447293449,
+  "warning": "The same-target assay distribution is a conservative empirical comparator, not identified pure assay noise. Target-family and publication-block holdouts remain required."
+}

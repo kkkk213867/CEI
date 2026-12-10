@@ -1,0 +1,3 @@
+endpoint,target_pairs,unique_chemistries,documents,median_abs_delta_eta,strong_reversal_tau_0_5,noise_qualified_reversal
+IC50,89404,39162,116,0.3029722160000001,1268,1238
+Ki,19438,9102,46,0.26315351499999906,545,517

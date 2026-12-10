@@ -1,0 +1,45 @@
+{
+  "draws": 5000,
+  "endpoint_results": {
+    "IC50": {
+      "cross_chemistry_clusters": 39162,
+      "cross_pairs": 89404,
+      "cross_rate": 0.01418281061250056,
+      "cross_rate_ci_high": 0.01530709744460955,
+      "cross_rate_ci_low": 0.01308658731623321,
+      "cross_reversals": 1268,
+      "endpoint": "IC50",
+      "rate_difference": 0.010035848080670803,
+      "rate_difference_ci_high": 0.011288714895662015,
+      "rate_difference_ci_low": 0.008796322731746985,
+      "rate_ratio": 3.4200479275231612,
+      "rate_ratio_ci_high": 4.005675734225119,
+      "rate_ratio_ci_low": 2.9286276500565336,
+      "same_target_chemistry_clusters": 46386,
+      "same_target_groups": 54980,
+      "same_target_rate": 0.004146962531829756,
+      "same_target_reversals": 228
+    },
+    "Ki": {
+      "cross_chemistry_clusters": 9102,
+      "cross_pairs": 19438,
+      "cross_rate": 0.028037863977775492,
+      "cross_rate_ci_high": 0.031327260693591055,
+      "cross_rate_ci_low": 0.025034387885530376,
+      "cross_reversals": 545,
+      "endpoint": "Ki",
+      "rate_difference": 0.02514339476084676,
+      "rate_difference_ci_high": 0.028551894829434946,
+      "rate_difference_ci_low": 0.021828206624675984,
+      "rate_ratio": 9.68670311426768,
+      "rate_ratio_ci_high": 16.469873158917164,
+      "rate_ratio_ci_low": 6.611430877336545,
+      "same_target_chemistry_clusters": 10096,
+      "same_target_groups": 12783,
+      "same_target_rate": 0.0028944692169287334,
+      "same_target_reversals": 37
+    }
+  },
+  "seed": 20261119,
+  "vertex_disjoint_pairs": 2605
+}

@@ -1,0 +1,10 @@
+{
+  "bindingdb_rows_processed": 3243660,
+  "candidate_cycles": 46958,
+  "complete_novel_document_cycles": 118319,
+  "complete_replicated_cycles": 118319,
+  "matched_measurements": 39324,
+  "matched_novel_document_measurements": 39324,
+  "replicated_novel_document_pairs": 85831,
+  "replicated_target_pairs": 85831
+}

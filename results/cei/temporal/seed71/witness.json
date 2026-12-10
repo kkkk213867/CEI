@@ -1,0 +1,25 @@
+{
+  "best_model": "pair_edit_logodds_quantile",
+  "chemistry_features": [
+    108842,
+    8324
+  ],
+  "fold": 0,
+  "full_features": [
+    108842,
+    10185
+  ],
+  "protocol": "temporal",
+  "q99_source_rows": 18130,
+  "seed": 71,
+  "test_positives": 167,
+  "test_rows": 7195,
+  "train_positives": 500,
+  "train_rows": 72980,
+  "training_only_q99": {
+    "IC50": 1.7769491867400007,
+    "Ki": 1.5702004511099927
+  },
+  "validation_positives": 80,
+  "validation_rows": 23575
+}

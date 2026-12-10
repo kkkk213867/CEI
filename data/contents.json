@@ -1,0 +1,2897 @@
+[
+  {
+    "file": "data/processed/enriched_cycles/assay_cycles_enriched.parquet",
+    "bytes": 25569394,
+    "sha256": "ff5337cb93d412eb60b703d502ba83440d21183252b98cc57fbcee65b2a6376c"
+  },
+  {
+    "file": "data/processed/panel_benchmark/document_fold_map.json",
+    "bytes": 2384,
+    "sha256": "02241a5329dd79e8d37b4c3a642aab166fffb152764cbf82272b80403427dacd"
+  },
+  {
+    "file": "data/processed/panel_benchmark/family_fold_map.json",
+    "bytes": 1036,
+    "sha256": "24f8ebbc97eb68a3f76001062c56ac2797bba81d5c7981400b3269cff7b879d6"
+  },
+  {
+    "file": "data/processed/panel_benchmark/panel_benchmark.parquet",
+    "bytes": 7161488,
+    "sha256": "4882a0eb9afbffcb586d252d87ba926c4bd1d5f9993ab3453bc548df1c0153ae"
+  },
+  {
+    "file": "data/processed/panel_benchmark/table_protocol_sizes.csv",
+    "bytes": 1542,
+    "sha256": "b5915fadaa0a796292af7ddfd827fb7ead6c5ba51cde2065af68570ffd235a16"
+  },
+  {
+    "file": "data/processed/panel_benchmark/target_fold_map.json",
+    "bytes": 3208,
+    "sha256": "09e9d89dcaa178c485bac1533ce57db5a0d6fb675d6e1dc6164163d6dd2f06e9"
+  },
+  {
+    "file": "data/processed/panel_benchmark/witness.json",
+    "bytes": 380,
+    "sha256": "4001678a772c7984408a792b9375477ad90cf915380cb2845cf5a05f0178963c"
+  },
+  {
+    "file": "data/processed/target_metadata/document_metadata.parquet",
+    "bytes": 4466587,
+    "sha256": "347278ce06654df86371a6a2eb2bd1c973e5784fcefa801559b8a58d0dc4cfb9"
+  },
+  {
+    "file": "data/processed/target_metadata/target_metadata.parquet",
+    "bytes": 3651043,
+    "sha256": "42ced6abf9d29bd633fecd821aa394f9861b2459dbe807ac50f0e0bd307a3ab9"
+  },
+  {
+    "file": "data/processed/target_metadata/witness.json",
+    "bytes": 119,
+    "sha256": "5b6937265d69212213fff82ccf548d2618006318ae92d5662ce245a18a202cdc"
+  },
+  {
+    "file": "results/bindingdb/replicated_cycles.parquet",
+    "bytes": 2287804,
+    "sha256": "1a68b5e6b49ccae55b7562f970b56106272b98383afb0d882ed87611aaf0b527"
+  },
+  {
+    "file": "results/bindingdb/replicated_pairs.parquet",
+    "bytes": 2317418,
+    "sha256": "3200d102210e56686da5a45a3c886f6f3e1e44e0b0585ea0bf18611f7c6f0c64"
+  },
+  {
+    "file": "results/bindingdb/witness.json",
+    "bytes": 316,
+    "sha256": "8bf4a7ed5b2006df4321d70b20a83b7d11b20329b310e7e2d5b401a44bf19522"
+  },
+  {
+    "file": "results/bindingdb_cei/external_predictions.parquet",
+    "bytes": 3891740,
+    "sha256": "b192abce677c157c6bdb654262988dadd8e93e255915a9eec181cc069a55cab3"
+  },
+  {
+    "file": "results/bindingdb_cei/metrics.csv",
+    "bytes": 618,
+    "sha256": "8209dac90a2884b6188fc80c27008c1cf69129b05d10dcaca44d0bc736c8a1fe"
+  },
+  {
+    "file": "results/bindingdb_cei/witness.json",
+    "bytes": 299,
+    "sha256": "55061d73735f181f9dd4acc8e63b1d18e9da7be4f29957d3fed01f91d7ced186"
+  },
+  {
+    "file": "results/bindingdb_previous/external_predictions.parquet",
+    "bytes": 3890000,
+    "sha256": "2446322ff9a9fbc8c9649256f08c88e1e61399e431e0d0e5053501000a5a9b5e"
+  },
+  {
+    "file": "results/bindingdb_previous/metrics.csv",
+    "bytes": 618,
+    "sha256": "9cd70d86d3f55892ccabc8dec9124eaf2d5a95be42011f1025717300790c58a4"
+  },
+  {
+    "file": "results/bindingdb_previous/witness.json",
+    "bytes": 305,
+    "sha256": "2113e458287613bde1f1280eaed178f8880cd3e89225bd8ed303b1692b5448e8"
+  },
+  {
+    "file": "results/bootstrap_heterogeneity/summary.json",
+    "bytes": 1575,
+    "sha256": "c97eee6900c4cd1fb429d77d47a3d738f797c16098edeb6dfa4d35def9a2bbcf"
+  },
+  {
+    "file": "results/bootstrap_heterogeneity/table_bootstrap_reversal_rates.csv",
+    "bytes": 782,
+    "sha256": "701eb776c9f5e436b330dbe6a33758c7f2b93f738fed520b520ae1f440241616"
+  },
+  {
+    "file": "results/bootstrap_heterogeneity/table_vertex_disjoint_sensitivity.csv",
+    "bytes": 132,
+    "sha256": "1ab023b7757f87dcbb9a672d051a548423fcec212b17e82b9998cde4fa629dd7"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed11/metrics.csv",
+    "bytes": 2426,
+    "sha256": "118b0a7d04d462e5a9c3af77573111fc51d7d78595fbc807dc69e9a5dacc810d"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed11/predictions.parquet",
+    "bytes": 939183,
+    "sha256": "3e37724b21086b3dde7c7b4a749c1044a5ca94a800b93ea937d87d6a612c5f19"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed11/witness.json",
+    "bytes": 469,
+    "sha256": "da038de068bf4102ce50393020a4c65dd78a60bdc0954f372baebe531f03e5a3"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed23/metrics.csv",
+    "bytes": 2430,
+    "sha256": "ff55a8920fc8e3bb402ea8394134978fe8e6bff9d8868a3da59327aafd77ea72"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed23/predictions.parquet",
+    "bytes": 939140,
+    "sha256": "1f6277b91f5b0c6c0334682b3c180fb42e26f5ddac105da2097dec72c2532e06"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed23/witness.json",
+    "bytes": 469,
+    "sha256": "2dedb08dd2718ced6da2c3bab0b0a506f556dc51b7fe976d3268b1d0a2395b53"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed37/metrics.csv",
+    "bytes": 2437,
+    "sha256": "d281ad686f315ff8a2806e2042a56129bff370f0b48807a41238941398895de1"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed37/predictions.parquet",
+    "bytes": 939034,
+    "sha256": "c473ad0714a5796b0e3d0f550ad3eb076fb0098738513acb176b47de76dbdac0"
+  },
+  {
+    "file": "results/cei/chemistry/fold0_seed37/witness.json",
+    "bytes": 469,
+    "sha256": "7b34585760047462422e22ecc6b6d68f7959370c8019f5e1d72e0d6a626f7220"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed11/metrics.csv",
+    "bytes": 2408,
+    "sha256": "cc6c5be77a72f4e5cfaa6ff23ffb2afadf8062a43b503d8438e6cca18ed6fa18"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed11/predictions.parquet",
+    "bytes": 923058,
+    "sha256": "cdb57766de9cb36e4b011ffef916cf053a531be1626109033ca4552c9f20e5eb"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed11/witness.json",
+    "bytes": 477,
+    "sha256": "f66eed21d1e797d55a680e94675e306a983c805873051cbe7afca86be9632b99"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed23/metrics.csv",
+    "bytes": 2429,
+    "sha256": "2c772f437bc5ae7f6b1a388e9b883efc7e892dadda6e073175ff834bf995947e"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed23/predictions.parquet",
+    "bytes": 923172,
+    "sha256": "0abba8c4cd23c8a8ac29a044702dcf6e1befce6767c4b7a0be26782775ddb616"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed23/witness.json",
+    "bytes": 477,
+    "sha256": "797661b8302f2ceaca9fb22fc04b5eec0508c930fea700ccabb137fd105f40da"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed37/metrics.csv",
+    "bytes": 2430,
+    "sha256": "3f1f96349da0eda3a2e07496bdc5de9089bc29d74f84c34cd4d3663320b13e93"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed37/predictions.parquet",
+    "bytes": 923248,
+    "sha256": "0475009180435ba537dd6644406aea009d8f627eb9828eef0056b1d5a590d752"
+  },
+  {
+    "file": "results/cei/chemistry/fold1_seed37/witness.json",
+    "bytes": 477,
+    "sha256": "8452f258db01f6353b627699c3d89edaa27e1c591d04069b0db39a99b795d238"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed11/metrics.csv",
+    "bytes": 2413,
+    "sha256": "e39409abd8a28b20a8bbd6bd9c4efeef327b50c5c91659efb24507cc1df1c2bb"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed11/predictions.parquet",
+    "bytes": 945352,
+    "sha256": "854a8ecf413e0f434235390b5a276431959b378b4f693bb5eba3537f5222fcba"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed11/witness.json",
+    "bytes": 477,
+    "sha256": "8d78cf1df36aa4e18207bdec32ab9e9c701154d81d7fce5d6e0e2b2942c072bd"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed23/metrics.csv",
+    "bytes": 2418,
+    "sha256": "f5ad686bd18175a672b3035e1140b1825e41b86f2cca554796467fa086414e57"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed23/predictions.parquet",
+    "bytes": 945916,
+    "sha256": "bffeb890f3fdb8be669966610ad263cd5ae672998467c1c958b5a634c02bc56e"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed23/witness.json",
+    "bytes": 477,
+    "sha256": "daf21c353a2e16ab4b99676d6d19d46cf3344b73098e70a0e4b6c94a3a22f933"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed37/metrics.csv",
+    "bytes": 2442,
+    "sha256": "ebec776bc7abb2161ec12ca52836f80f45e34db7890680bab465b49450895dd9"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed37/predictions.parquet",
+    "bytes": 945642,
+    "sha256": "bc5783ea7069b09e0d9c1b9d218e51f35eb42781f2c511c12d4023a0e87f01aa"
+  },
+  {
+    "file": "results/cei/chemistry/fold2_seed37/witness.json",
+    "bytes": 477,
+    "sha256": "291b91c0ce5d512d0f233573439efb3dc656a8df4aaab6834f2b05698922fed8"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed11/metrics.csv",
+    "bytes": 2409,
+    "sha256": "ce13cddd42fe1e8e64e9884382a47f774a624bd50d4cb78e375bd39a2bbc526c"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed11/predictions.parquet",
+    "bytes": 935461,
+    "sha256": "f75c57e7118c022585e0f1ccbe109c37d8d291c090d47983d682968d4b0ef71c"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed11/witness.json",
+    "bytes": 470,
+    "sha256": "1eb71ff64d9d9fd7ebffccc589a3cb5c72a7c46f208586211d11116fe98ffd9b"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed23/metrics.csv",
+    "bytes": 2428,
+    "sha256": "7f042237b16f4f4ab3dbe6b8add75ba11e3911096a02daccca1bffc6101ed719"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed23/predictions.parquet",
+    "bytes": 935503,
+    "sha256": "620c7b9e18b363a2b49138166eb70834cd5c1db24f6d4ddb4649d44c716cd276"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed23/witness.json",
+    "bytes": 470,
+    "sha256": "36017b79cda4bd8927543823bfd156e84a95ad4f173529b46146466aeb1b2cd6"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed37/metrics.csv",
+    "bytes": 2434,
+    "sha256": "1be962dd3c623fd1de397c8a4c1207f31bfdf657fae8d7561980da30e8c68b6f"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed37/predictions.parquet",
+    "bytes": 935464,
+    "sha256": "f0d663b4610140333e362ece4d9c722fbe5cee613645de1bae8a33e1337ace78"
+  },
+  {
+    "file": "results/cei/chemistry/fold3_seed37/witness.json",
+    "bytes": 470,
+    "sha256": "d4a21a2688e65a5d8d722a11814da62431b07f99c561c5b300641662e36eca87"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed11/metrics.csv",
+    "bytes": 2405,
+    "sha256": "cd0aae33f506b46fbb4dbb33952712ff29780fb9b6efd00bfaa4d5ac44fb8f2a"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed11/predictions.parquet",
+    "bytes": 934342,
+    "sha256": "78f65af18fba83bf3b856e1ff23335dd6eab376fb96314f4d7415821c673697a"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed11/witness.json",
+    "bytes": 469,
+    "sha256": "761f3e7df936f62996f490dda1e3639244b882d7b4e1a82f997873924f2bfe41"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed23/metrics.csv",
+    "bytes": 2405,
+    "sha256": "cc997493fc60d123c11cf1ff525947bb553c2491f02a9127a9e6473f84ceac40"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed23/predictions.parquet",
+    "bytes": 934342,
+    "sha256": "9c257cf81e4b733e8f7ded1a0518ee4317d073a072228395d5b1dd49527a54f7"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed23/witness.json",
+    "bytes": 469,
+    "sha256": "8e621f140f3cc6a416c2370bc6306299de85b310aaf802b1a65865bec6b8b05a"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed37/metrics.csv",
+    "bytes": 2407,
+    "sha256": "7b2a5971094ef70c4f207c12af7eefb72f95b6d4b628b7dc38cf963d23258ebf"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed37/predictions.parquet",
+    "bytes": 934422,
+    "sha256": "b4d0641dc8afb6a990da687ca88940d6096e288eb0affbde159be7eab9d92252"
+  },
+  {
+    "file": "results/cei/chemistry/fold4_seed37/witness.json",
+    "bytes": 469,
+    "sha256": "3c6102ea38565c18c062fb3153bd901f0efc7de9e2097cda579c60190ab96e9b"
+  },
+  {
+    "file": "results/cei/temporal/seed11/metrics.csv",
+    "bytes": 2393,
+    "sha256": "41fe5875eb5de7dc806f5b503ada165d6916cf62e5701793d11c3897142008dc"
+  },
+  {
+    "file": "results/cei/temporal/seed11/predictions.parquet",
+    "bytes": 256903,
+    "sha256": "7bf5626fa0939520b522e00559e4cb1b709e26d3e96d7e905013b3b91164ca44"
+  },
+  {
+    "file": "results/cei/temporal/seed11/witness.json",
+    "bytes": 464,
+    "sha256": "55d639ea70a740608a8a3691a3491c51934e25bc861d4697cbcc5f4c8dfe108e"
+  },
+  {
+    "file": "results/cei/temporal/seed23/metrics.csv",
+    "bytes": 2313,
+    "sha256": "9467e2be7ac767cdc693e849ff999559b469fefec0aed18a9f68dd315726dbb7"
+  },
+  {
+    "file": "results/cei/temporal/seed23/predictions.parquet",
+    "bytes": 170410,
+    "sha256": "a679e0d6a9f4a0ca9c94354481b9227f3bec73fa5b9423e238dc54eb7988c50d"
+  },
+  {
+    "file": "results/cei/temporal/seed23/witness.json",
+    "bytes": 464,
+    "sha256": "f937d20974dabf790a2c27c13218db9ce2160a44212c6f818044596a1d074c7b"
+  },
+  {
+    "file": "results/cei/temporal/seed37/metrics.csv",
+    "bytes": 2331,
+    "sha256": "9494b5b845f89242cff63b61a4d9c6807b5b11617021339fb00231dce6fdda23"
+  },
+  {
+    "file": "results/cei/temporal/seed37/predictions.parquet",
+    "bytes": 231141,
+    "sha256": "5f4618036b7cd95a2907be3c675d97a9f87f7ed71be0926dddf7133737fc5ecc"
+  },
+  {
+    "file": "results/cei/temporal/seed37/witness.json",
+    "bytes": 464,
+    "sha256": "cfa2912ad3bbc7d2669183e57960c274a9665f00df4cabeaef444dff81eac381"
+  },
+  {
+    "file": "results/cei/temporal/seed53/metrics.csv",
+    "bytes": 2356,
+    "sha256": "5f959fb757973fd5b54b5cda2cc971aa12b748a6d72cef877e32dcbb097ee910"
+  },
+  {
+    "file": "results/cei/temporal/seed53/predictions.parquet",
+    "bytes": 150980,
+    "sha256": "16a69551f6c4b956e83986c2a9d04579b7906467b941ac42d138b6708fca6fad"
+  },
+  {
+    "file": "results/cei/temporal/seed53/witness.json",
+    "bytes": 474,
+    "sha256": "3df688757aa083fe7538c44b352d7d5f25f44cb47a9deca88338367a45778689"
+  },
+  {
+    "file": "results/cei/temporal/seed71/metrics.csv",
+    "bytes": 2381,
+    "sha256": "3b8a8745d751b58f067d952a27c1f220be87f578b7fec91312fe02aa771dd442"
+  },
+  {
+    "file": "results/cei/temporal/seed71/predictions.parquet",
+    "bytes": 161206,
+    "sha256": "7880a578f5d4ca02388e403f1f1312148292024b8a15cff219a8c0150785cc6f"
+  },
+  {
+    "file": "results/cei/temporal/seed71/witness.json",
+    "bytes": 474,
+    "sha256": "0edbd8daa41dc4d7bc9d7022e78093fe318fbd33e5b92e22f262468e960228f9"
+  },
+  {
+    "file": "results/control_summary/e2_paired_differences.csv",
+    "bytes": 3309,
+    "sha256": "c1004bbf739869575bf58aa3cdd60c4960b514c1b2371ffb1eb142f3555619d8"
+  },
+  {
+    "file": "results/control_summary/e2_paired_run_metrics.csv",
+    "bytes": 9394,
+    "sha256": "a044a614739c4491809c44b03d748c6be82645cc85aba56c8e37cace64bed1de"
+  },
+  {
+    "file": "results/control_summary/e2_summary.csv",
+    "bytes": 1202,
+    "sha256": "ff5895192cae1a8f888579a52369056661d09890773c1e385fcfa1c901a3989a"
+  },
+  {
+    "file": "results/control_summary/witness.json",
+    "bytes": 8304,
+    "sha256": "321292272f242eeeb58c724decd52650c5747ef11957ce9c756cb10c0acaabc5"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed11/metrics.csv",
+    "bytes": 1131,
+    "sha256": "69da6388b04f4f518058f30edd6f2e8107eca58ba7106936097e6c552a93b8e2"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed11/predictions.parquet",
+    "bytes": 583995,
+    "sha256": "ed455b4fddef96416136a236449826622949701306d25c52e91302e6edaf9c73"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed11/witness.json",
+    "bytes": 514,
+    "sha256": "bfe7246c0164600e705d0c1cbd8c1dd9e8a879bdb3ca9cd4a92d1589db5d56e4"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed23/metrics.csv",
+    "bytes": 1146,
+    "sha256": "682f0289030c5af812d7100e6eae627ec9dd32c364e7d8c348c36cc71814604a"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed23/predictions.parquet",
+    "bytes": 584066,
+    "sha256": "a6a70c5feaa8fcf018d2edefbf2780525673bbc9ad489aa0eb8e6469622bcd71"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed23/witness.json",
+    "bytes": 514,
+    "sha256": "064e8cb8892b0b5a6ac649a144452ed464c18e8f6d4938dd4f410ded7c00782f"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed37/metrics.csv",
+    "bytes": 1147,
+    "sha256": "0faeb38f3f387010b29d24ddd424230b7ad319ddd417cf4c535f785c5f408d40"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed37/predictions.parquet",
+    "bytes": 584004,
+    "sha256": "0b30806625d7f08e926975d25662648b9f9e0c90e70510418151c05f5deade6d"
+  },
+  {
+    "file": "results/controls/capacity_single/fold0_seed37/witness.json",
+    "bytes": 514,
+    "sha256": "6b0e65e94be3c5e1fe10d9b839c35026043e23408caa19ee22a1e50d57398d41"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed11/metrics.csv",
+    "bytes": 1129,
+    "sha256": "9f19e7726650ff7233d63ddf7945ea45ae8547f2b5aa7b4017e596ffb7ba7b9f"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed11/predictions.parquet",
+    "bytes": 574640,
+    "sha256": "6c093c435ac00a9035df6f2b39f90161a827cc7f947bf958c3799f715063734d"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed11/witness.json",
+    "bytes": 522,
+    "sha256": "abcc201353f28144b2a48deb90f7d6dc0dcdd187260e9dae79d1916a33d7b7dc"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed23/metrics.csv",
+    "bytes": 1145,
+    "sha256": "c33b1bc9194c9ab0b24c6bfed084c96a755af4d682a73690abab45715ea6917d"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed23/predictions.parquet",
+    "bytes": 574584,
+    "sha256": "c686809b0d559014dd6cf8335c77ab099ab13638cfc66e8ddfa3841f5327e731"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed23/witness.json",
+    "bytes": 522,
+    "sha256": "929b1b94835b1ddd42a34a850f7b3dba902e9b8dba7eb3f85d5911a5b2dee2fe"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed37/metrics.csv",
+    "bytes": 1143,
+    "sha256": "4eef334ef3992261936589e75f61ae2d08a8faac9252c030f2ad000fd564e58a"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed37/predictions.parquet",
+    "bytes": 574521,
+    "sha256": "a9460524bd09e151fb947194549bae99427e5dc654afafaf67890e6d8a8f15b0"
+  },
+  {
+    "file": "results/controls/capacity_single/fold1_seed37/witness.json",
+    "bytes": 522,
+    "sha256": "d9f200d7303ccdcf8e9457eeaae9469e33727ff2be06c317f762bdfb762c7ca8"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed11/metrics.csv",
+    "bytes": 1142,
+    "sha256": "1e4c1eab0a3ebb696a01bb51ba324ef3f73d4040f8bf9c2955bd3b566eb725e5"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed11/predictions.parquet",
+    "bytes": 588023,
+    "sha256": "3f9882d668baacfae3bdf5bcafb4777208c77ad83d4efc885c54e39baaf8493c"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed11/witness.json",
+    "bytes": 522,
+    "sha256": "d9b691ff4e45946596a98698ffb1d5fef3454c1676284b7bb20ee4d9572fa3a9"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed23/metrics.csv",
+    "bytes": 1144,
+    "sha256": "d1852de8c42a9fab1745f33886824bb241dcf60cc8f8ff363d4241c6dab7b278"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed23/predictions.parquet",
+    "bytes": 588087,
+    "sha256": "4e13fb09c75adbc839db243ce6cf04380b7fde42362954481c9197dd5c4dcdc8"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed23/witness.json",
+    "bytes": 517,
+    "sha256": "194ee635c347eeca60e6c74fd26d3d8c5e17cec2371468133e511923e06c30a6"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed37/metrics.csv",
+    "bytes": 1146,
+    "sha256": "a053de2db75f0d1c7aa7b4d4816ec99775582a463375bbaf7e16a0bac449b2d5"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed37/predictions.parquet",
+    "bytes": 588030,
+    "sha256": "d459cb7ce451e9be7ffbe4e4517e3c04ca5e1bde2b722ebaf56d84f84cd99667"
+  },
+  {
+    "file": "results/controls/capacity_single/fold2_seed37/witness.json",
+    "bytes": 522,
+    "sha256": "e2adbeb57860fcd7615ec727e508e461ddb0fce0b7d5e105306d54c76c2b50e6"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed11/metrics.csv",
+    "bytes": 1141,
+    "sha256": "be6a820a75da274be7dff28df03b83de809120d73801df9ee51bb3d091a7fdad"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed11/predictions.parquet",
+    "bytes": 581867,
+    "sha256": "643eb327377fcb26cf4467bf9ed926ec8faa407ddf35a49bac9485ed1a5de010"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed11/witness.json",
+    "bytes": 515,
+    "sha256": "75e88a427e73815236b700cbbac28c6a7d5dcbb865ee3ee5422d404503c87850"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed23/metrics.csv",
+    "bytes": 1144,
+    "sha256": "ad501473fc73e117d8dd347d638c30e426b0cbafa236f5670d79d19959a7b283"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed23/predictions.parquet",
+    "bytes": 581589,
+    "sha256": "7d7fa0775cd274c549c890e1aeff415c21ad52d4b8156d2f61d855e2fc4131b3"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed23/witness.json",
+    "bytes": 515,
+    "sha256": "746f7683e54d5d647cdde5c44f3c1fc8e030ae4ae3b9f88ee20ad2cfa59c433e"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed37/metrics.csv",
+    "bytes": 1143,
+    "sha256": "f8e8adcfbde9775c29fb04457db80ebcc4b6acee3ea2a1a7e1d1ae36c4a388d3"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed37/predictions.parquet",
+    "bytes": 581770,
+    "sha256": "9f53172853be14512ea0a0f9497566f718243771c3949ca806425b93a1a112f0"
+  },
+  {
+    "file": "results/controls/capacity_single/fold3_seed37/witness.json",
+    "bytes": 515,
+    "sha256": "1da54db62b6682e52040c111fb604159ad32ecfce2a906d64f87e9c7fd560602"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed11/metrics.csv",
+    "bytes": 1135,
+    "sha256": "cb9cbfd662991496e761d2ef29722aedf6142cbafe1dd0b7abf7ab5b6722f6f7"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed11/predictions.parquet",
+    "bytes": 580235,
+    "sha256": "2b2ca25f49c3f85b2ad0c9a27c16db641d75088c9132c800de828a1b6de836df"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed11/witness.json",
+    "bytes": 514,
+    "sha256": "1ff223a3b06697b35ee3cc6b1bbb499c3ab2a74807836a5e2ffdc260380fb650"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed23/metrics.csv",
+    "bytes": 1128,
+    "sha256": "de7068057a80345cd1f475e8c4ddd58d3681f32e6a36e78725d6f3c412b5944c"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed23/predictions.parquet",
+    "bytes": 580162,
+    "sha256": "56a3ca167fd327ffbcad861209d76c7e8e56108689920b11ac6947fac427d827"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed23/witness.json",
+    "bytes": 514,
+    "sha256": "918277c56cb11ff3aeeb9314d652f9eb22038d715639a8283c14f544c9ad2912"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed37/metrics.csv",
+    "bytes": 1129,
+    "sha256": "7a28fc58e5995e908ff84cd2f0b00716a07fd6fdf768102a7d877a83c843dd37"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed37/predictions.parquet",
+    "bytes": 580118,
+    "sha256": "48ac4628d8b03c6d9d2adaa1e4e191bf158b8ad7ce7fbc8d56da5eb0e682006e"
+  },
+  {
+    "file": "results/controls/capacity_single/fold4_seed37/witness.json",
+    "bytes": 514,
+    "sha256": "b53939f1740095118d20d384b8eece24fbe5a0ff4a2d274c7c77ce7c6552ea5e"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed11/metrics.csv",
+    "bytes": 1612,
+    "sha256": "868d873ecc8ac21367e99df6a8f9be73a468a6c38720e110669eb76ba949547d"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed11/predictions.parquet",
+    "bytes": 763039,
+    "sha256": "a3a47d2da73bb363c8a32cab1685fdb6e752ac0551b57da9840240d32331c7b3"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed11/witness.json",
+    "bytes": 510,
+    "sha256": "14af2e154a3aa352935abed2e4d321c09c425705dd4b6000671a03154025fabf"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed23/metrics.csv",
+    "bytes": 1617,
+    "sha256": "adcc05e09e9567822ab9e2aaf2fd7da1ff6e4abeac355d9ccd76d5525add719a"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed23/predictions.parquet",
+    "bytes": 763047,
+    "sha256": "8e5b0476ebadb595f85fc52d44bd98b5fe0687a42ad6103ef466d31290d89a7f"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed23/witness.json",
+    "bytes": 510,
+    "sha256": "647e787564c4b9a2108413be39ec6167ddcd9d9a94d57566900de663712a7cf7"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed37/metrics.csv",
+    "bytes": 1613,
+    "sha256": "aad47eb75d12788cb539931a01f70fdd0f17752c802878c173afeacd28a88280"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed37/predictions.parquet",
+    "bytes": 762962,
+    "sha256": "db6613fac97a7271da7691ab354ebf441a3a92ed5b8b01149a4baf9f484e86e4"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold0_seed37/witness.json",
+    "bytes": 510,
+    "sha256": "96e95a3465f287e83d6298b696a0756e258da9c9ef0a781582d419d122937979"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed11/metrics.csv",
+    "bytes": 1618,
+    "sha256": "8ca52ae211ecfaa5d42bf67057da9214d9069fd743c1702156d3d11abc2a4321"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed11/predictions.parquet",
+    "bytes": 750146,
+    "sha256": "087f90d3ed9224643455fdd3523612152689fd08f751d1af6f40cf481c95af67"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed11/witness.json",
+    "bytes": 518,
+    "sha256": "7da137b32462b454d395c4e31486fc2f59ce6d17c296572e30f6ecd0abf0283e"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed23/metrics.csv",
+    "bytes": 1616,
+    "sha256": "c79e1d3db7d6174904145259b0579b3421e94ca6f27b22189926d806254f65e4"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed23/predictions.parquet",
+    "bytes": 750279,
+    "sha256": "12fede36507630389e18b8ea663f0bffc43e303ee0b1c160f954e74b8486ec5b"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed23/witness.json",
+    "bytes": 518,
+    "sha256": "bee17a5095e9828997b5047ae11f2c4bb84de134f83196395139448b6863ce0c"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed37/metrics.csv",
+    "bytes": 1603,
+    "sha256": "ad692ef5d75e2bb837669dceb8cdb4e5d9abf53f91771aea6358554c8e38e36a"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed37/predictions.parquet",
+    "bytes": 750334,
+    "sha256": "4651128afc09f7eb5069515c3723a0851ee8ebccfeff31886ff6c3547483cb08"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold1_seed37/witness.json",
+    "bytes": 518,
+    "sha256": "446d8a85148ca400f8f034579120d06079db4828d128b11bb5e67481e43180d3"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed11/metrics.csv",
+    "bytes": 1606,
+    "sha256": "61138b52a7a5d0c865009bc07a7e7522d869d7267bbeb014956c12b9775a9fa5"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed11/predictions.parquet",
+    "bytes": 768086,
+    "sha256": "f71cd1add3477ef69f3100260b14ca81f8380a44ca55b420aad6d9e900dca989"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed11/witness.json",
+    "bytes": 518,
+    "sha256": "db6c6153ce434525617407b74d15baf0e7020ac18f6c1b71d916bce4709e7a52"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed23/metrics.csv",
+    "bytes": 1611,
+    "sha256": "5fc2649a7237b6db5924c4c1ff904a9da708aefa8ad290fda13026a9fb994ff2"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed23/predictions.parquet",
+    "bytes": 768692,
+    "sha256": "28aa3d64a7320d424847b103f85eb704dc3205654d4ca7d5b3558861a99f1d9e"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed23/witness.json",
+    "bytes": 518,
+    "sha256": "bbf4da434f78619aa54f03998e663493a1348765ad8e2907a88e0923a29e125b"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed37/metrics.csv",
+    "bytes": 1619,
+    "sha256": "fad393438f130659004b6067bd2d08be79fb8d02ffba2d0099a57d23851d8074"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed37/predictions.parquet",
+    "bytes": 768461,
+    "sha256": "88b0068e5cd1414fba988429f13ba104880bf6f89b33b590af6f004537543ea1"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold2_seed37/witness.json",
+    "bytes": 518,
+    "sha256": "7172df6583fea00837fbcc53907b0ef2a83a8f8e3b200214cda73b5725e56f12"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed11/metrics.csv",
+    "bytes": 1583,
+    "sha256": "35ad399533d2bfe65de80e7174cd40ee42a4ad938a8ea2853e563aa6b166907b"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed11/predictions.parquet",
+    "bytes": 760204,
+    "sha256": "0413c876ef873ccd52b33e947ae85682fb245dd7fe8a9736dac6296686c7514a"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed11/witness.json",
+    "bytes": 511,
+    "sha256": "7c971f9e80114aae5e9cf9dcc7355a0c23e87eff5028c9013cac5226cd3392d3"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed23/metrics.csv",
+    "bytes": 1611,
+    "sha256": "120c692c2f71e4549761c8187bb2dafc411aaf55cfc882ede78c9316693ae523"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed23/predictions.parquet",
+    "bytes": 760207,
+    "sha256": "fe541dbc806e7e96d39bfdcb70b0142e61fdff001d3ab07f0a16178cdf8648bc"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed23/witness.json",
+    "bytes": 511,
+    "sha256": "cd4820a3bb96c60fd473eb62be89fc14b605ff7ee8b3fd88c8d55c31b724d081"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed37/metrics.csv",
+    "bytes": 1616,
+    "sha256": "5a7eed502a17a5adbbab673384b4968d4da9f3739b30b2ed777cb1d0be4b463e"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed37/predictions.parquet",
+    "bytes": 760220,
+    "sha256": "4444b10e51d65106984410a53446be9e19aa55e3185acb24e05cad384cb6ca0a"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold3_seed37/witness.json",
+    "bytes": 511,
+    "sha256": "d5493b89bfdc3cbea6311fa1b16f34885b30e931900ba7ff8920b749a106c261"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed11/metrics.csv",
+    "bytes": 1587,
+    "sha256": "aff8fa9b305a587036ad5a43c35fa2e945774cb23cd33fa5722802a8df68ff28"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed11/predictions.parquet",
+    "bytes": 758777,
+    "sha256": "614fe624f029f0e227574b0320296c9c838d574b95641127d3cb464c89c0cbb9"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed11/witness.json",
+    "bytes": 510,
+    "sha256": "e985d59f82f6360e892e8c5a0a56eb9fc6280b3588f837897d47b97562f5b133"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed23/metrics.csv",
+    "bytes": 1593,
+    "sha256": "8f845a3bf7831e6013a30a8f588797143324a2e40c22007b2a023323369d7508"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed23/predictions.parquet",
+    "bytes": 758814,
+    "sha256": "f5dee308a5b79d77fcac536d4091709732c08e19166f23deb54ea11414efb978"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed23/witness.json",
+    "bytes": 514,
+    "sha256": "918277c56cb11ff3aeeb9314d652f9eb22038d715639a8283c14f544c9ad2912"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed37/metrics.csv",
+    "bytes": 1595,
+    "sha256": "3121f9e22a77fdc9c70743a6f28d8ef5a352ba8c1b94275e7d0f2d6e93eca03a"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed37/predictions.parquet",
+    "bytes": 758855,
+    "sha256": "c44f7bcd58eea024a327899463b710d171b887ccadf3c150479b0ca6e4e0db22"
+  },
+  {
+    "file": "results/controls/no_support_gate/fold4_seed37/witness.json",
+    "bytes": 514,
+    "sha256": "b53939f1740095118d20d384b8eece24fbe5a0ff4a2d274c7c77ce7c6552ea5e"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed11/metrics.csv",
+    "bytes": 1891,
+    "sha256": "a98452f007c85f1bb2c5ba7c6f404eda7af1e2f98964d563f97109b52e2d523a"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed11/predictions.parquet",
+    "bytes": 767157,
+    "sha256": "21fb440e95b42e48661fdc6f4938d6268adfe6235a3165a52ecba2ad569c4869"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed11/witness.json",
+    "bytes": 513,
+    "sha256": "db56ce400bee7c21c873c89fa3cb6eb689480be78f0054ab0614bbf8fac53991"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed23/metrics.csv",
+    "bytes": 1895,
+    "sha256": "5efd9d027f01f34be454eb649a10b8abcfe032f16016f6bbfdf48242337bf335"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed23/predictions.parquet",
+    "bytes": 767676,
+    "sha256": "5bea7748aa92342f37aa20258ddfacad41cca8ce0b1cc68dfcd1c9bc705de539"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed23/witness.json",
+    "bytes": 513,
+    "sha256": "2ba092c9242a12b623d1785c90d25040d5baa7a1c5bb06941d146cf09ec435e2"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed37/metrics.csv",
+    "bytes": 1899,
+    "sha256": "ff3557414b2a399adfdb366b80401a69d8e3284385acff1a8ca300bcef1e5061"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed37/predictions.parquet",
+    "bytes": 767081,
+    "sha256": "ef0d63234567574f8cbd32d840ba44a0af1fe57fb0f507f97eadd90bedc7d6a6"
+  },
+  {
+    "file": "results/controls/relation_only/fold0_seed37/witness.json",
+    "bytes": 513,
+    "sha256": "d58a0afdde26e5824eddd84a40d590907feddc48b1597c7706aa9b782708d995"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed11/metrics.csv",
+    "bytes": 1898,
+    "sha256": "3858828c08f863778461b28b2b0897f538e9281fff3d01569b3d2c54bafc9fd8"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed11/predictions.parquet",
+    "bytes": 770228,
+    "sha256": "3205b1d7b0fea4086cff5251271cf931b2c4a5fa6284bcaf97746d8fb54ff2e3"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed11/witness.json",
+    "bytes": 521,
+    "sha256": "cf6639d28859da658e023ea70cc6ea8a46bdf0cd5ef78a921dae995eda2d652a"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed23/metrics.csv",
+    "bytes": 1897,
+    "sha256": "9753b6d788173ea213c772e0fcd8bafe02747edec693a616ac7b85d2f94b43ea"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed23/predictions.parquet",
+    "bytes": 770012,
+    "sha256": "cedff61dcaa043b4a25d054f730839bf0be62bd82a405c09dd7899d548e11854"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed23/witness.json",
+    "bytes": 521,
+    "sha256": "d15f6a9a11696790eb99252e47e65375ff46edb37b8cd8bf1f14aa4b4e22af80"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed37/metrics.csv",
+    "bytes": 1881,
+    "sha256": "c88f0699e64a11bb766ff27852bcd4bda763d2c0aec3f52f3ff2b84c3921018c"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed37/predictions.parquet",
+    "bytes": 770260,
+    "sha256": "0d85ac7140aa80b4af8f47934a689d4956e1cd1ea3da8518ebfc873485714b56"
+  },
+  {
+    "file": "results/controls/relation_only/fold1_seed37/witness.json",
+    "bytes": 521,
+    "sha256": "ae209aeda692b00b3d34b8221277d2bb0f5c1d9b7cd92ed7dfff3c0d3f00acfc"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed11/metrics.csv",
+    "bytes": 1896,
+    "sha256": "87b54781acd2ed10532e8d383b79e8a518c42f2aad7a844abf1efc130007ee5e"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed11/predictions.parquet",
+    "bytes": 785490,
+    "sha256": "c523c894036c9ea203b9b6c7db45234072996aa9bed157e7edfc7039829474b3"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed11/witness.json",
+    "bytes": 521,
+    "sha256": "7b97169cb1a1be9c19f2b64072357380b0eed8951c5642ff7ee7e7beca96ea7e"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed23/metrics.csv",
+    "bytes": 1896,
+    "sha256": "fa3933060a704ff73dd5256f9abbbc1c8797eb52a9d6104af51140d1fcd19198"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed23/predictions.parquet",
+    "bytes": 786081,
+    "sha256": "0f6c711fd7dd3e8573d2c648bc8302fea6927dbc6792b6387bb4f25c6f7ab805"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed23/witness.json",
+    "bytes": 521,
+    "sha256": "1cbdf5078e2759e7fc3cb190b0100fa682667189b254698098a533c9877654cc"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed37/metrics.csv",
+    "bytes": 1878,
+    "sha256": "b45fe9b4a1e108694c1291e46a430229ce03233da36a003b655188631f75ebbd"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed37/predictions.parquet",
+    "bytes": 785863,
+    "sha256": "cf083a7031dbf4d00ddcf3e576ae10b211728ae6d7fe7dff4dba9109ffa96d78"
+  },
+  {
+    "file": "results/controls/relation_only/fold2_seed37/witness.json",
+    "bytes": 521,
+    "sha256": "972fd9185970300bccbc3656426220a4cfb5a9d179c9d19bf419daed90a7ef1b"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed11/metrics.csv",
+    "bytes": 1896,
+    "sha256": "88e0b3e087c3b515c1f7eae51e37efb1b7cabe1d62fa8c62964f21c33ad81459"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed11/predictions.parquet",
+    "bytes": 768010,
+    "sha256": "a824d98f27042c6aa004abe20ca45feb2bddcd4da81b263c4ee248ebbeb91d3f"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed11/witness.json",
+    "bytes": 514,
+    "sha256": "a33d8b9ba83478f28a16d010bff57043e179e7008af0ad1e0bbfaa492d91b029"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed23/metrics.csv",
+    "bytes": 1897,
+    "sha256": "0a30d5ca35805dc46aeaaff02acfceaed638626e5c2507a77bf515cb79bd7a64"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed23/predictions.parquet",
+    "bytes": 767643,
+    "sha256": "744225f92f4633a08108e3bb12570251059b8f23216203e1390edae3bb565ee7"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed23/witness.json",
+    "bytes": 514,
+    "sha256": "6232c691875287796e08d7523094a12f098eceff14ca85aed47a7e3189676d02"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed37/metrics.csv",
+    "bytes": 1895,
+    "sha256": "4cba1db3d5ff074e2fe054d50d5fe937915bf79c527fbd20147f9062f508432e"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed37/predictions.parquet",
+    "bytes": 767903,
+    "sha256": "757f70e2d485b29141a6fab32bf81aeedf99dbc075e51dc810a0625f3d496930"
+  },
+  {
+    "file": "results/controls/relation_only/fold3_seed37/witness.json",
+    "bytes": 514,
+    "sha256": "be30298a45f4789b89b84ee62940e88bbd2af6e5a215dbcdf7bb38f28fb11e33"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed11/metrics.csv",
+    "bytes": 1870,
+    "sha256": "baea0b4756b9927133d16eef6be1655a3d6cfcadfa6c44cafca6025d9248f558"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed11/predictions.parquet",
+    "bytes": 765682,
+    "sha256": "0168ef9cd50512d0370a34fb20526367bab2ccebdc51a5be01455edd52b2bd17"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed11/witness.json",
+    "bytes": 513,
+    "sha256": "29ac9f619b3b0c21db71c80db905eb129899fc91c83b2a892034118fde45eff9"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed23/metrics.csv",
+    "bytes": 1874,
+    "sha256": "d705f3763c24dfd4ab58b55a8aa687fc18c67ee32d6bf70d42be687c39bb9d91"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed23/predictions.parquet",
+    "bytes": 765871,
+    "sha256": "7775c9715517f144d11a4a11bcdcb631bb9e520819b1f6bdaf08845dd95616a5"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed23/witness.json",
+    "bytes": 513,
+    "sha256": "c24ca9c286c0bcbf67edc09cfd76a6e4c0817fed46b8ac6e034c9cc98a266a56"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed37/metrics.csv",
+    "bytes": 1873,
+    "sha256": "716c6b5693065ef88c2924091ca5d8adc4ebb4921c2e57ce0d23d4a9fd4040a1"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed37/predictions.parquet",
+    "bytes": 765753,
+    "sha256": "c2878bd837c08eb7f743e469f05401376f9ea55085827d9b23fef10ab410e534"
+  },
+  {
+    "file": "results/controls/relation_only/fold4_seed37/witness.json",
+    "bytes": 513,
+    "sha256": "a2ea4f3ccbef8af6de15aecbaf3ae3aa265c8a33f45ae3b925e7968c80912c53"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed11/metrics.csv",
+    "bytes": 1147,
+    "sha256": "759d8babbe16c6c3a3c8d92556946aa03fdc693d6c82001dbdf83159077e2531"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed11/predictions.parquet",
+    "bytes": 584175,
+    "sha256": "619a94f58f3ac1d7f0ee5275540f0f38811c273b55ae940d838d460360deb961"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed11/witness.json",
+    "bytes": 514,
+    "sha256": "bfe7246c0164600e705d0c1cbd8c1dd9e8a879bdb3ca9cd4a92d1589db5d56e4"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed23/metrics.csv",
+    "bytes": 1149,
+    "sha256": "462300ad40b5001b6dc8ceaade0763940af7d513b4ba4df346ea60d37c66ee9d"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed23/predictions.parquet",
+    "bytes": 584351,
+    "sha256": "66468ae1d392beca414b9199f3739564ebb66257ed0598305d4f7b4c0428d43d"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed23/witness.json",
+    "bytes": 514,
+    "sha256": "064e8cb8892b0b5a6ac649a144452ed464c18e8f6d4938dd4f410ded7c00782f"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed37/metrics.csv",
+    "bytes": 1146,
+    "sha256": "dc53f3f55f012494bf296849a6892ed5c610b60826527827b96f64a1a84c22f0"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed37/predictions.parquet",
+    "bytes": 584155,
+    "sha256": "432cac3f37a55970705472782df72233846942f9fa2fee58a3f0c5898cdf22af"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold0_seed37/witness.json",
+    "bytes": 514,
+    "sha256": "6b0e65e94be3c5e1fe10d9b839c35026043e23408caa19ee22a1e50d57398d41"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed11/metrics.csv",
+    "bytes": 1129,
+    "sha256": "fb4d83cb2a9708a67e3f13e8006c676d292d4facc52f791b9304c310fa7358e6"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed11/predictions.parquet",
+    "bytes": 574783,
+    "sha256": "7f68d76871673b7cf0b92429323c46830a14925b7c4aeeac12f9db265b58be2a"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed11/witness.json",
+    "bytes": 522,
+    "sha256": "abcc201353f28144b2a48deb90f7d6dc0dcdd187260e9dae79d1916a33d7b7dc"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed23/metrics.csv",
+    "bytes": 1142,
+    "sha256": "505cdce7793ae25b1956ed18ce52df5b274c8cf37ae48dffb885b8712c72b4d1"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed23/predictions.parquet",
+    "bytes": 574829,
+    "sha256": "3badac872fc71ae9cdda114e4ac877d4b3bc119f821dd3f2e69c6a68a7e95848"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed23/witness.json",
+    "bytes": 522,
+    "sha256": "929b1b94835b1ddd42a34a850f7b3dba902e9b8dba7eb3f85d5911a5b2dee2fe"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed37/metrics.csv",
+    "bytes": 1142,
+    "sha256": "faa0fe57ddd64d8953ea84ec9edf9e333d8f3b00479eb6c6f6d2411ff428a596"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed37/predictions.parquet",
+    "bytes": 574818,
+    "sha256": "622d7deb122e799ba520d7404343398de42fea7d576c8910c14e4184d96b6a9a"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold1_seed37/witness.json",
+    "bytes": 522,
+    "sha256": "d9f200d7303ccdcf8e9457eeaae9469e33727ff2be06c317f762bdfb762c7ca8"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed11/metrics.csv",
+    "bytes": 1142,
+    "sha256": "0dc196643bb07b39fa79b5955def5dc808e57673926c3f33f0d03b09591ca345"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed11/predictions.parquet",
+    "bytes": 588836,
+    "sha256": "2e5ddc8eff38390b2305a75762d0ca8a79eead8defc2d5cd5f1a5a03dfe62ed2"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed11/witness.json",
+    "bytes": 522,
+    "sha256": "d9b691ff4e45946596a98698ffb1d5fef3454c1676284b7bb20ee4d9572fa3a9"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed23/metrics.csv",
+    "bytes": 1147,
+    "sha256": "64a7d1f6b57786caf45f19cfe3f94ab080aa24c97da10416ab52f075c018b4e3"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed23/predictions.parquet",
+    "bytes": 588817,
+    "sha256": "8ea2a10a9a71a23dd310f57d33ea9f573e497add1ea77a4b14e8220e93683746"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed23/witness.json",
+    "bytes": 522,
+    "sha256": "0fce45637a2ca596d9c8c53f5e79209bdd02ff7ac1a52724d520a77b1197e19b"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed37/metrics.csv",
+    "bytes": 1145,
+    "sha256": "39beaca83ca9c824c6c205bbf842603d2a49d572dae2c23d89403ceca4ccf5da"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed37/predictions.parquet",
+    "bytes": 588823,
+    "sha256": "f1b0807f371d7ab419a7897c407e9ff97e1e03b1adcd52ec918b94b6a815c380"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold2_seed37/witness.json",
+    "bytes": 522,
+    "sha256": "e2adbeb57860fcd7615ec727e508e461ddb0fce0b7d5e105306d54c76c2b50e6"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed11/metrics.csv",
+    "bytes": 1142,
+    "sha256": "57811e8f07b0e52713a562afd519837b5feaf44297b5ff178c375be5817397f6"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed11/predictions.parquet",
+    "bytes": 582318,
+    "sha256": "08a509b515a15494e5eaef163cb4542a94afb229e8960423be6ba9877cf80778"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed11/witness.json",
+    "bytes": 515,
+    "sha256": "75e88a427e73815236b700cbbac28c6a7d5dcbb865ee3ee5422d404503c87850"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed23/metrics.csv",
+    "bytes": 1145,
+    "sha256": "09ea49eb66655ba65c2967e707dc61880248ed33b7ead5c03343a88d9d4ad559"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed23/predictions.parquet",
+    "bytes": 582242,
+    "sha256": "cbf1dd13447c06f3e4fef098d67d9e6683531a8c146f3c7d2fe00d393b2ddde6"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed23/witness.json",
+    "bytes": 515,
+    "sha256": "746f7683e54d5d647cdde5c44f3c1fc8e030ae4ae3b9f88ee20ad2cfa59c433e"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed37/metrics.csv",
+    "bytes": 1139,
+    "sha256": "498ee0c3c372dc0d60af6297cc32921402befaef0af584eff74e383fbb5ac93f"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed37/predictions.parquet",
+    "bytes": 582262,
+    "sha256": "201ac8a2e4932ef492d021c8e13c69f96ec33e6060141f64244f2aad2852c497"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold3_seed37/witness.json",
+    "bytes": 515,
+    "sha256": "1da54db62b6682e52040c111fb604159ad32ecfce2a906d64f87e9c7fd560602"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed11/metrics.csv",
+    "bytes": 1132,
+    "sha256": "07e4552a321feb7abc5fa91857af214ac803c6c673a20dc3ccc93974e73b954d"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed11/predictions.parquet",
+    "bytes": 580540,
+    "sha256": "0c0087f74516e9c79cce11379c6cf32cddc54ec90059f817509e81eb69034a96"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed11/witness.json",
+    "bytes": 514,
+    "sha256": "1ff223a3b06697b35ee3cc6b1bbb499c3ab2a74807836a5e2ffdc260380fb650"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed23/metrics.csv",
+    "bytes": 1126,
+    "sha256": "33833ff24754abef9b972ffa2b997174fbe5b43eeeedc95f9be5bf1166d20281"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed23/predictions.parquet",
+    "bytes": 580585,
+    "sha256": "a5675d5912cbcf92102598f28118ef15362adf16b425c10ad561cba1a5265574"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed23/witness.json",
+    "bytes": 514,
+    "sha256": "918277c56cb11ff3aeeb9314d652f9eb22038d715639a8283c14f544c9ad2912"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed37/metrics.csv",
+    "bytes": 1134,
+    "sha256": "62d2be8dffe2cbee1c5710808c2b7020c6948ef81b9887609c391730e946617e"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed37/predictions.parquet",
+    "bytes": 580669,
+    "sha256": "83c1337cc0afe2cc365b75c89d0f32ad4f16a2c41e5e84650aa992e7087864d4"
+  },
+  {
+    "file": "results/controls/simple_multiset/fold4_seed37/witness.json",
+    "bytes": 514,
+    "sha256": "b53939f1740095118d20d384b8eece24fbe5a0ff4a2d274c7c77ce7c6552ea5e"
+  },
+  {
+    "file": "results/cycle_audit/noise_qualified_reversals.csv",
+    "bytes": 771044,
+    "sha256": "113144054ba9d5e2e6de4e1d58bdd423370ebd8e05b66ec1769d712d155d5254"
+  },
+  {
+    "file": "results/cycle_audit/same_document_cross_target_pairs.parquet",
+    "bytes": 4675433,
+    "sha256": "cc248cc99f2ba68e954b70704b3036545905e56fcd880f9c2742f61ac8edca5c"
+  },
+  {
+    "file": "results/cycle_audit/same_target_assay_pairs.csv",
+    "bytes": 7028148,
+    "sha256": "bdb30ab7a23c6592e2a70d3a346eaac30f9802231f568f8ce9947c15489be243"
+  },
+  {
+    "file": "results/cycle_audit/summary.json",
+    "bytes": 975,
+    "sha256": "ee7457e733d21a791307ed787f792c62f41a421aaaa603054d43741c2de490e7"
+  },
+  {
+    "file": "results/cycle_audit/table_endpoint_audit.csv",
+    "bytes": 216,
+    "sha256": "8c1778e3dcb028ffedcdd67fc7fe50eb61d1e4143dd5c57ad7ffb36e39572cec"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed11/direct_history.csv",
+    "bytes": 1292,
+    "sha256": "bc6b7de971130e2ae36558d03c37b5586fa31e5f215b27f51391de5d6fd971ef"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed11/metrics.csv",
+    "bytes": 208,
+    "sha256": "96dadf70bcb462654a98b4be0e75233474810fc258ed6a4a7a60913bd085258c"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed11/predictions.parquet",
+    "bytes": 713326,
+    "sha256": "8daf10f1bfb4a36f875a57e195cd06348c0236bea5a5c73126778cc2afcdf3bb"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed11/regression_history.csv",
+    "bytes": 2514,
+    "sha256": "837178f2a80e5ce835dbd32c4a592886ecf5e00cf36a2bb23c08e37328adaf98"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed11/witness.json",
+    "bytes": 1025,
+    "sha256": "b14fe1fbc0f475fc33160da80880284a39702bd4e71faeb806c7bd4219cbc2bf"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed23/direct_history.csv",
+    "bytes": 900,
+    "sha256": "a479016b3ea0926a6469bf184f2033e0faa762d7a809da125421ebccdc6e764a"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed23/metrics.csv",
+    "bytes": 210,
+    "sha256": "60e059db34df5574da975784a1db52dda788b99335394fc25197e3c497224be6"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed23/predictions.parquet",
+    "bytes": 716259,
+    "sha256": "dbe743ea574d5c8731f961cc8c1b0b670a2c5c6d9b39b98c7af975dd030c31ad"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed23/regression_history.csv",
+    "bytes": 2519,
+    "sha256": "f7ad45a59bf95949480a9ff4b140bc096a934a673e955c78d3d3f5b0fc857145"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed23/witness.json",
+    "bytes": 1027,
+    "sha256": "5b4df4064a02c93a6ef47d421c1ef0883a85a8ea258be825cdde14735c0d085f"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed37/direct_history.csv",
+    "bytes": 1290,
+    "sha256": "d0f5b855687af8235e0b4496f5fd796e4f860224e0ce155f7a4d1079435e2a2c"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed37/metrics.csv",
+    "bytes": 208,
+    "sha256": "af3c12a56646bbf7b53ef285b774277808e08b70b87c89983e6a29e2e16d9584"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed37/predictions.parquet",
+    "bytes": 715932,
+    "sha256": "ee4e903e4b8d807cd60ed8d48437ffab7b2a48e1b7c3fcd6f66435b5419e4916"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed37/regression_history.csv",
+    "bytes": 2518,
+    "sha256": "9065ec795e24a8c30b2e01f7cd81e710a3bba61698a8cd65d662c2b1e0a0e99f"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold0_seed37/witness.json",
+    "bytes": 1025,
+    "sha256": "efdba4c57f850e79dd123058ac14f5831cda9f5f08af47d9de452ed78c935814"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed11/direct_history.csv",
+    "bytes": 1290,
+    "sha256": "8039750a65b56b364ea098796b0ddfa1ac350ea210e2925d0f0881bf90713752"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed11/metrics.csv",
+    "bytes": 209,
+    "sha256": "b31917f2f274764ee6341a0f3dd1f92874940d17fedffce16438b88c3ab28d27"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed11/predictions.parquet",
+    "bytes": 706092,
+    "sha256": "5ee36e7e5d996af22a3da9819cee799d48d6b677877c908af68f3d0c342ea75d"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed11/regression_history.csv",
+    "bytes": 2512,
+    "sha256": "c4f3ed9739d0ed9779343e0422eb0cc9c8fa0960fd48d92b86fb034c3b14ada9"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed11/witness.json",
+    "bytes": 1034,
+    "sha256": "d1a92a1b9fe08a3fde6ef7a800ade38042df1bd028637b956c3d3383e1d7d4ba"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed23/direct_history.csv",
+    "bytes": 1282,
+    "sha256": "486f4fcf6b9c54032ed5ee68c9421f3b337e5a8b5c665dc00970d41698fb8c65"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed23/metrics.csv",
+    "bytes": 210,
+    "sha256": "15ad1f397d842ab6a72d86b74365c12b93d8d526629b45512d8cb121efa8a177"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed23/predictions.parquet",
+    "bytes": 705718,
+    "sha256": "16156fc1752f91c34d0cb3dd3bc7bdc8b07e8dfc0117250c931c7d41ccd0e25c"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed23/regression_history.csv",
+    "bytes": 2503,
+    "sha256": "c8bc20d7352f1f62e66c4df1280b64c4e23d78aec2b77667798753c2ce47fd95"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed23/witness.json",
+    "bytes": 1035,
+    "sha256": "3a2823627d86cf91dc1233465fd038ae555247c2fe921461549ef2da69eae853"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed37/direct_history.csv",
+    "bytes": 1280,
+    "sha256": "7a871d8cc932bf2fbb285c09abb7fc24783fdcfc0c78327527cf0e96d437993f"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed37/metrics.csv",
+    "bytes": 208,
+    "sha256": "663261f4ac9f9b8f9e21e627057a52c9bc6de79798f36a21704b857c6b86fe3f"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed37/predictions.parquet",
+    "bytes": 707361,
+    "sha256": "4a8d4af66010c698598fdd9d8bd8adaa154d80844e6727671d8bec4785957b70"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed37/regression_history.csv",
+    "bytes": 2504,
+    "sha256": "686348e2936469b0cab388a46a2fd8923aae4f8dddf403e5b92b98c937484721"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold1_seed37/witness.json",
+    "bytes": 1033,
+    "sha256": "d9c507e1a3acb935e7c350523b473a9a241fa4cfcdedf35d1b28049697569233"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed11/direct_history.csv",
+    "bytes": 1287,
+    "sha256": "a2306e39f3742ced439e70e9f57e8938ece82c99b7a43ac490f1e025f2436310"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed11/metrics.csv",
+    "bytes": 207,
+    "sha256": "d6716113f8c23b6822904fc6788bbe3ab15d801d67eec9e47289cecbfdd96a55"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed11/predictions.parquet",
+    "bytes": 725394,
+    "sha256": "5f88cb39d03f17ec1a5b2f2542bcbca503b3083bd59840a96eb8c1e3f7168db6"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed11/regression_history.csv",
+    "bytes": 2506,
+    "sha256": "4724305ffed778b19c8b6129e3eb332805d552aa553702a451702d5b96e99821"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed11/witness.json",
+    "bytes": 1032,
+    "sha256": "352baac04de0e3bc7b1f372570bcf549b2e8debbee49328201e7aa7cb2d52211"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed23/direct_history.csv",
+    "bytes": 1285,
+    "sha256": "12f8c767b6ff5d33ae57c52f347fec9fd7c15379bb0ead04430b0a4ebb78e795"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed23/metrics.csv",
+    "bytes": 208,
+    "sha256": "ba6e9ac435a2136ea939bd899e179956770f0f4f40001e7e9651c8b785fcc8a0"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed23/predictions.parquet",
+    "bytes": 725260,
+    "sha256": "e56b89f280221b19c18134af3337c2b7679702e2de276f9ac6ced630c3f64237"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed23/regression_history.csv",
+    "bytes": 2512,
+    "sha256": "93a0d470fb35edcfdb5c0e9275fccb2e64a8986cdfc219273913e87ab2a77f45"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed23/witness.json",
+    "bytes": 1033,
+    "sha256": "90e234503f9f2de0eea0c0cd84c6edbe1ff13ca9b987a4b99c02337327be0a3c"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed37/direct_history.csv",
+    "bytes": 1286,
+    "sha256": "d9171cf89782ad1fec0e73887bd48261be6f86217aa8c32e8a28709231fb69a4"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed37/metrics.csv",
+    "bytes": 207,
+    "sha256": "4611be8d074507092c9ca4c9ab3bf5079ab7b40cf5806b9a40b3c288058fe7a2"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed37/predictions.parquet",
+    "bytes": 723681,
+    "sha256": "a21d25d79fa6756c09b70bd0a538e797ebea6a08e94846ecd40af93ba9734d12"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed37/regression_history.csv",
+    "bytes": 2509,
+    "sha256": "1fbabb2a3589dee1b38f4bebf174f71a209ef0199c5a966e8572bfd475a668d6"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold2_seed37/witness.json",
+    "bytes": 1032,
+    "sha256": "06867e95ed641e83405e58fa7ac40c8b78d4c7421bbe8657cc8ff701b4ec789d"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed11/direct_history.csv",
+    "bytes": 1291,
+    "sha256": "8efbffa8776b2844c18c614e07b7fdb9aad8c80aa646a8490c7fc31eec690e19"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed11/metrics.csv",
+    "bytes": 207,
+    "sha256": "51f2dcc0860bb06576067ba02254eca0a828249a2adf181f7cab1e9f0d49834c"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed11/predictions.parquet",
+    "bytes": 714359,
+    "sha256": "54dcb2806c04d87a7a223bd2ad8070c59122574a451970d0128b31ee783e0926"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed11/regression_history.csv",
+    "bytes": 2498,
+    "sha256": "fa35de542d86c6e78adb2febffabf8ecc9367c3f1baaeead596037478019d8e6"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed11/witness.json",
+    "bytes": 1025,
+    "sha256": "3823655eeccb3beebdfe84000abb73a66ceb6593163bc45d3fbd76e2266c214d"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed23/direct_history.csv",
+    "bytes": 1289,
+    "sha256": "a0543f79818d14328842ac95f147b5f667a6221369e7c41b4d83ed4354977ccb"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed23/metrics.csv",
+    "bytes": 207,
+    "sha256": "e15c4203d733d276d0e37a74df00cd4114a00e4d1cf6cd9ccfb6d75caef6840c"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed23/predictions.parquet",
+    "bytes": 718000,
+    "sha256": "2c772c89ecd4edfaf68a4d151ee8a8e783a1d2ffbcd43b8fc1ae58fbb231916e"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed23/regression_history.csv",
+    "bytes": 2512,
+    "sha256": "a038e3227fdb7c715844de71337ab8c4c8ef313f07d472de1c26874985917ffa"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed23/witness.json",
+    "bytes": 1025,
+    "sha256": "9dc72776376c81175d1203bcae0d4292d28fbf618f12b4eee2b7a6fe60bb623c"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed37/direct_history.csv",
+    "bytes": 1075,
+    "sha256": "2d5c11a0b004f0e723301d00fc4b471fb91d771b809f4565fc726adb5e6ce4c1"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed37/metrics.csv",
+    "bytes": 208,
+    "sha256": "1d6b6d2b3ed278047e177298fca07df5cd19c4bdf11a3a7ae592fcf551d3adb6"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed37/predictions.parquet",
+    "bytes": 715884,
+    "sha256": "ea9a7c9730cff678fb57eb59df7b16e85f706226ff835962aa309679e21cbbcd"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed37/regression_history.csv",
+    "bytes": 2509,
+    "sha256": "937315590f9d5d9c674cb822f1c3f23f16d3dae801e74f60057ae5f5d9d428e9"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold3_seed37/witness.json",
+    "bytes": 1026,
+    "sha256": "46f411cad7de697c02128411c38d2fd6c071277b05e904d32f90b35c37f53644"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed11/direct_history.csv",
+    "bytes": 861,
+    "sha256": "e95b39bd77478ca0d04fafb24e08f3c30c4bbfd9baaf1ff855022737f71ddfde"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed11/metrics.csv",
+    "bytes": 193,
+    "sha256": "fc3b4a55fce63e522826c082c0e09137c137cc80c93eaafa51c2207f3fa6e7f1"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed11/predictions.parquet",
+    "bytes": 712615,
+    "sha256": "f427ad456dcb25923f90bb6d1645f72c44101c020d5183fea8b3f0e85d87235b"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed11/regression_history.csv",
+    "bytes": 2516,
+    "sha256": "651fce530c2c97543238a33a5901fa49086f887ffbd053e5ad949010730c83c5"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed11/witness.json",
+    "bytes": 1010,
+    "sha256": "5523519898df4c6b4b4da768b11b18edc274a24f1d52f9c3555e5ad0c467b4a6"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed23/direct_history.csv",
+    "bytes": 480,
+    "sha256": "422cfc48e47886bec1e5d07c4a9afe755b7b6a8470eb85e6e966c4bc6512197f"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed23/metrics.csv",
+    "bytes": 207,
+    "sha256": "c83e17265079399a80298e65fadc149e858142d3d22034be40ca1753aa0defb0"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed23/predictions.parquet",
+    "bytes": 712415,
+    "sha256": "eefea58ac9ff216055005a39c82763c45199e5698a9dda832a3ebdcd99b669f8"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed23/regression_history.csv",
+    "bytes": 2507,
+    "sha256": "93ce7594e9443a76bf4bf253a7eedf7655ead9e7cea415113b30aa800189f0f2"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed23/witness.json",
+    "bytes": 1024,
+    "sha256": "f8111d6a91ed475597ef6928fef1c9f2150cdbedc9d7a176cbc1e95fcb442344"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed37/direct_history.csv",
+    "bytes": 1290,
+    "sha256": "9d72c2be0902f670576c780f7e9f0ce0faca1109b849726bdab7de7eebc0dbdf"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed37/metrics.csv",
+    "bytes": 208,
+    "sha256": "ddc2c1934963078972d4a5648c32ca2345d6d762224e1cefc20bae550f7f77a8"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed37/predictions.parquet",
+    "bytes": 716938,
+    "sha256": "4c308d72dc301bb0fb58e3608a58e441bfa618f8ae9e96f3a4286a2e42f19ebb"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed37/regression_history.csv",
+    "bytes": 2517,
+    "sha256": "25c32b5f01eb25564fa1a0704337ad4e88138c5406f6a57b376bfb8abaeaa116"
+  },
+  {
+    "file": "results/graphcliff/chemistry/fold4_seed37/witness.json",
+    "bytes": 1025,
+    "sha256": "fca1de1a271b479cac37ad44192c30a328c6910fd13cac7dee7c7e8feeedf0a0"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed11/direct_history.csv",
+    "bytes": 577,
+    "sha256": "74f75e24a5aea381877cdd1674226316c7de5c904c78fd6b0e44c5d7a7e5a9bc"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed11/metrics.csv",
+    "bytes": 207,
+    "sha256": "ede3ae928f66953d7f3bd3da31bff744b3174942aa6c410b0a2188210a5a4a6c"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed11/predictions.parquet",
+    "bytes": 214409,
+    "sha256": "9beea4fee52632d97797e77bf4a150fbaf02280d77f33a2fd957a72994514870"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed11/regression_history.csv",
+    "bytes": 1045,
+    "sha256": "232aef1b29d817e92cb58ca0709523c20acdf0736a85a6ba9b1d8cbba23bec8f"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed11/witness.json",
+    "bytes": 1030,
+    "sha256": "6f7d62312e242378b1b17971702482deaf9f237b7255f4122d75da9e1fa8218d"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed23/direct_history.csv",
+    "bytes": 489,
+    "sha256": "4f8ae552ec5283ab61d7768c3d5f2047ac4ab96c113925708df817da875a5547"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed23/metrics.csv",
+    "bytes": 191,
+    "sha256": "38af31981cf7f58000fa53d017c916a8d7321b87844049d1bd6cd89f2b2e2a5f"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed23/predictions.parquet",
+    "bytes": 212817,
+    "sha256": "0b6250d5b7941467e9103596846e4abbf74f3ce7ec5bb93b86edc471d043a8f8"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed23/regression_history.csv",
+    "bytes": 962,
+    "sha256": "52b30322c86d598127629544cb350d2d68e973a14895a2386d53784b084211c4"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed23/witness.json",
+    "bytes": 1014,
+    "sha256": "40c7fed3714cf73d393cf63ae3235a015d8cd8d31bcf3113c4ca9c9c5fe48a7e"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed37/direct_history.csv",
+    "bytes": 537,
+    "sha256": "08bca2755a89d21019b83310bbc4b370ea9605677e9606a2f1baf7ac851da750"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed37/metrics.csv",
+    "bytes": 193,
+    "sha256": "922fc7859427b93bb401d92e37a6cc8be8b7f55e476219893b1865412afe06b0"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed37/predictions.parquet",
+    "bytes": 214295,
+    "sha256": "69c3177d2990bf78174d936e531d0e4e13ef12f7e1bab7958e5480c84563eba4"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed37/regression_history.csv",
+    "bytes": 1010,
+    "sha256": "37d826463b00c21cc02911a844ccb3af27c7dd64b1da672e8e9fe53b2860a0fe"
+  },
+  {
+    "file": "results/graphcliff/temporal/seed37/witness.json",
+    "bytes": 1016,
+    "sha256": "f1a0a5a9237f80df0430ce49b0395d8ce7bbe20018241be7b1b65e3d2138f040"
+  },
+  {
+    "file": "results/graphcliff_summary/bindingdb_graphcliff_predictions.parquet",
+    "bytes": 2216414,
+    "sha256": "49b82b6f8907d48b41c99d1baee23816a3d50094dba829ce6638a7e90167bcf7"
+  },
+  {
+    "file": "results/graphcliff_summary/bindingdb_metrics.csv",
+    "bytes": 268,
+    "sha256": "d141f979e868f631fe59a7c6ad3ca6dc911952ca9c8c23a1ac1cf5ca51e2f109"
+  },
+  {
+    "file": "results/graphcliff_summary/paired_bootstrap_vs_graphcliff.csv",
+    "bytes": 2339,
+    "sha256": "46621dfb2a0f6bc53515128eda11547bedd71d860df3e3a38ef1e207331b3d15"
+  },
+  {
+    "file": "results/graphcliff_summary/unified_run_metrics.csv",
+    "bytes": 4665,
+    "sha256": "601f2a700ed3e2074ceb076dd9b6ac4a7e44118b2afd92bf079abef485e7196e"
+  },
+  {
+    "file": "results/graphcliff_summary/unified_summary.csv",
+    "bytes": 985,
+    "sha256": "1945508491dd27db99a68a657459e3b30592e436c9acdb1b6b6d3092b84f7dd9"
+  },
+  {
+    "file": "results/graphcliff_summary/witness.json",
+    "bytes": 5676,
+    "sha256": "54dc8216fb6b690c6c9f07969ee54c897f2999887bf39a714ea4d7fe9874eec7"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed11/metrics.csv",
+    "bytes": 2394,
+    "sha256": "b88fe793b17f5a45075eca7b53c592170ff40b51ebfbeaa2a12478576548fc75"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed11/predictions.parquet",
+    "bytes": 938946,
+    "sha256": "792ad631a25cb3d2b23ff40a6ae06cbba9720ddc0e7dc053690edb56c66159fc"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed11/witness.json",
+    "bytes": 529,
+    "sha256": "797c1c10a9e4c29c45b8f600352281796c173444f40c70fea354ed31db6841a4"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed23/metrics.csv",
+    "bytes": 2431,
+    "sha256": "27116c2d85e356d0448f10de65a924ead3a8de5868aa40f42bc068ed8e8b9354"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed23/predictions.parquet",
+    "bytes": 939095,
+    "sha256": "7219c5b480822171d40d0e046e4ba85c96e239b17486319a7f2f8025710e3f7b"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed23/witness.json",
+    "bytes": 529,
+    "sha256": "81874659304c9ccac787cda8e6deb5dd786a86082d36f7c8d1609f3d27d4e059"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed37/metrics.csv",
+    "bytes": 2428,
+    "sha256": "34fb182917a79f41c8f93f94ded1dcba28a83703954b4f66a19e2880df4d1ca2"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed37/predictions.parquet",
+    "bytes": 939139,
+    "sha256": "9548a974ff08f9341561d1d826c45a3ab3003201688e17ca11b0243eb75fcd03"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold0_seed37/witness.json",
+    "bytes": 529,
+    "sha256": "7ed3e48f462ad527bd978c3a31dcc404281b7ba8448419b8836baa6c05d4bea1"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed11/metrics.csv",
+    "bytes": 2429,
+    "sha256": "beb441376412cac0bb6460c9bd289dfa7a3f3f3c45b9352c18a06d8d17c9e38c"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed11/predictions.parquet",
+    "bytes": 923269,
+    "sha256": "0bb83939263c3343f03627beda631af5ffa0387a3e49e221df36be2564b4fcd4"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed11/witness.json",
+    "bytes": 529,
+    "sha256": "1ff353a3cd1952e055362b285dddd38054c024871e54f6f42ff066e5ca680eb2"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed23/metrics.csv",
+    "bytes": 2435,
+    "sha256": "1c7be04b6e9c5e8ca34ba28a4a09f720f06d13f2047144804c28a3de3b81824c"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed23/predictions.parquet",
+    "bytes": 923288,
+    "sha256": "c76b818227f28884b89c9e8c92cc4879baa11db3d6a2543233af0e728151b4ee"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed23/witness.json",
+    "bytes": 529,
+    "sha256": "72347569af18f60cca623510082bd0de97243a5484c1d42826a645bc29bebae3"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed37/metrics.csv",
+    "bytes": 2434,
+    "sha256": "bd1a270e7f7240e0386a26db91323249cb5517835876c41044b8f2b4598db060"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed37/predictions.parquet",
+    "bytes": 923340,
+    "sha256": "0ac81fffdc76f26577188699c395ba79eeab188af4efdf4e97e6b37c8cea59b2"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold1_seed37/witness.json",
+    "bytes": 524,
+    "sha256": "8ff2cc31aa328cfdcf4b853b8aeba0b6b406ab1602c0e34b081699e1f230aced"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed11/metrics.csv",
+    "bytes": 2417,
+    "sha256": "c88ece55a8fd3c030e1e52620fa8adc37751b9ee35497c39a6cc513fa4487d06"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed11/predictions.parquet",
+    "bytes": 945769,
+    "sha256": "a95f4d577da15e838a7ea1bf35659e0ee517b103144dbc425ca26a3d4baf5b4f"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed11/witness.json",
+    "bytes": 528,
+    "sha256": "90ceca4849d91300e38355531e468550fac831ddf2d107d6789d5a2df7788502"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed23/metrics.csv",
+    "bytes": 2438,
+    "sha256": "fef478d6441211b64bd70ca18bab6f719a34f7439a4f65d4dce8ec93f06d264d"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed23/predictions.parquet",
+    "bytes": 945954,
+    "sha256": "84c16c31ce59e3270009879c811ddb85df040a85e6af7774fe931b897e316c55"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed23/witness.json",
+    "bytes": 528,
+    "sha256": "66e45446e5cbfafe805e52e6abb872db881c5f80292da476e0bd3b2693f94662"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed37/metrics.csv",
+    "bytes": 2429,
+    "sha256": "207c35766af84273e4b2b1aef56e69863cda83080b925ed2353445b5fea471bc"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed37/predictions.parquet",
+    "bytes": 945740,
+    "sha256": "7b1c547135010d78cf280a040600bb6e3ea3f975a7dc65c796c5ab2a2e796bdf"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold2_seed37/witness.json",
+    "bytes": 528,
+    "sha256": "228402326e799a788e928138bdfb696d7149dbd2db3974e0598253bc78fc5a48"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed11/metrics.csv",
+    "bytes": 2375,
+    "sha256": "33cabe1fa2b5af5ed636a6951b9dd93f1b02410645a407210ca3fc59c84d6a05"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed11/predictions.parquet",
+    "bytes": 935559,
+    "sha256": "2dc757472f366cde6305934c1ba997d73fe9dda271827078d8047af69ed1ca30"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed11/witness.json",
+    "bytes": 528,
+    "sha256": "c5893717938069ed27223a14e2e9661763a83bef107e4a850716c87ee07e9fa5"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed23/metrics.csv",
+    "bytes": 2419,
+    "sha256": "bc28d3b71b942b6791ccbf6f7c09549625b1d1ec526cdf65d4b6f9b0ad58cb40"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed23/predictions.parquet",
+    "bytes": 935504,
+    "sha256": "39b9484d0512f63076b1a40bbac1787cfeb38799946636d8613932733e9acf34"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed23/witness.json",
+    "bytes": 528,
+    "sha256": "0191dba7b03e63014d37a66d4f227bf82279f50fb9120ca03f5fa37deac85663"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed37/metrics.csv",
+    "bytes": 2419,
+    "sha256": "d5fc31869b108223394d4b8b8324ffd86303e9feb16ec279b2195dd41f308a11"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed37/predictions.parquet",
+    "bytes": 935554,
+    "sha256": "dc74e7c0b991ad985e1f2b8543f0d51d25823d30f2213d3b111f3f70a813bff7"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold3_seed37/witness.json",
+    "bytes": 528,
+    "sha256": "d9264a4f98599746a10ef53922df2cf194c068406b240cb57cdd80bf188247d3"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed11/metrics.csv",
+    "bytes": 2412,
+    "sha256": "3ed9f41eba48b9538000ac313fbada9a54cdba9dc93bd4e2b7503e0f6dfbe0bd"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed11/predictions.parquet",
+    "bytes": 934520,
+    "sha256": "ff24f350d78de27d82cba54ef709b8794de1970fa5b3033847168c968d92d3fe"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed11/witness.json",
+    "bytes": 528,
+    "sha256": "181784a2812185b043935c6c85721113efb26aae2874cafb8d1d704b2840e731"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed23/metrics.csv",
+    "bytes": 2415,
+    "sha256": "a9b726c272b7648e972daabdb96a8d1d6eca6bf233580334d24e9798bc81c4cd"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed23/predictions.parquet",
+    "bytes": 934449,
+    "sha256": "ea59c50d553c2b1a7dea50838162917955e879de917986a71fa8dd628f708ea7"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed23/witness.json",
+    "bytes": 528,
+    "sha256": "5d27d5133836e2980eed1f1bb192d65c0f4b4c6b1ef7a47df1eb842057c375a1"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed37/metrics.csv",
+    "bytes": 2410,
+    "sha256": "4f6bc5fec5600a2f308a1025245faf3b4323787254b454e2c34a21c5b1cb726d"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed37/predictions.parquet",
+    "bytes": 934380,
+    "sha256": "1032695f8d65839ddcb5731deecc3c780b59c4b4c5d96c5d22231c6ef2e67077"
+  },
+  {
+    "file": "results/noise_q95/chemistry/fold4_seed37/witness.json",
+    "bytes": 528,
+    "sha256": "7c1d2f986b82a9963a416b8d57c6916d97fd1caf57b51e33b483e6bf6b76cf71"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed11/metrics.csv",
+    "bytes": 2436,
+    "sha256": "31ef777d357559adf3694fb1f37338c56727396297b77e6a4203ca9e68b8a9a2"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed11/predictions.parquet",
+    "bytes": 938606,
+    "sha256": "493e7b1ecee5b67ad48736a42abae8dad0438a0f34f94e5eb31873f71a75cf15"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed11/witness.json",
+    "bytes": 527,
+    "sha256": "8f29dc763991a71387d01625a951a11d980d34672075c26c5d14c4953cae08d2"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed23/metrics.csv",
+    "bytes": 2401,
+    "sha256": "85cf305d92b6e7d0904a868b117b386225a05a7ebc30600128186f02338ed0fe"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed23/predictions.parquet",
+    "bytes": 938423,
+    "sha256": "191798b4566020454e9860ea24cf53a159f3ce5a47f2f4fc1346d445e921b65e"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed23/witness.json",
+    "bytes": 527,
+    "sha256": "5ae60fbe508fd971301ddd166e36739c1766220d296db652403d0acafef409e0"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed37/metrics.csv",
+    "bytes": 2438,
+    "sha256": "3d31af48c6311894540fa1279235ca262a4df106ecdfbe9b284f38f092a9c99f"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed37/predictions.parquet",
+    "bytes": 938455,
+    "sha256": "91cc5b5da875220791ee0098dd2825a76b521ec6d34a612f3107f1ea9c9aa421"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold0_seed37/witness.json",
+    "bytes": 527,
+    "sha256": "a2f9647167c59d5e7286e7007c93c06d9ed04b0e779dad2c3c983a1ac34ca0ef"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed11/metrics.csv",
+    "bytes": 2427,
+    "sha256": "c0dd178bb5a8a3c38279366ca804fd8cd71d6299c11e5006c462e1b6f04846c1"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed11/predictions.parquet",
+    "bytes": 922732,
+    "sha256": "e8aed767dbe546ec6f89d08084006b1ea0dd3adc03ff2671eee4675509b758f2"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed11/witness.json",
+    "bytes": 528,
+    "sha256": "d097133ac20623e26c11864af9a16f5cc9a063eeef4a9db905a4fbcf4a75e9be"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed23/metrics.csv",
+    "bytes": 2421,
+    "sha256": "aad9e0de7418ac18e9767b990ce65c4c4061c3fa6c6401d4ce5bc334d70d8f93"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed23/predictions.parquet",
+    "bytes": 922669,
+    "sha256": "11d4b6beda20221639a1dc5352f173e380628b1f5a5da56e8ad29cd790163aa3"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed23/witness.json",
+    "bytes": 523,
+    "sha256": "dde9a9c5d571d5dc918acc8558635d479c8569c3ea75b5a8ebd4d5e97cebb317"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed37/metrics.csv",
+    "bytes": 2431,
+    "sha256": "96102581553be2b2305f4e31bbf34a94bd39ffbc912a9daf691ac1afd51fef3e"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed37/predictions.parquet",
+    "bytes": 922699,
+    "sha256": "9e70d68328ee8d5a3eba26107ab10552c532e59d0aced56f083c02e11864c4bc"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold1_seed37/witness.json",
+    "bytes": 528,
+    "sha256": "aed27e8bb8e1a2f2e9ddd4270530ddfff65b1c9c08dafc240b847cc8d3108d43"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed11/metrics.csv",
+    "bytes": 2438,
+    "sha256": "58f3bd176a172135771a5def5b4ed0ee032dabaa8f95bfbac3e2bbb81e598d6e"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed11/predictions.parquet",
+    "bytes": 945402,
+    "sha256": "ceba505f7e0acc2454cfcc0c6e63ee866705cdf4652e06e8153b1c155d9d8003"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed11/witness.json",
+    "bytes": 528,
+    "sha256": "d5ea9d93f685584088ec12619212322e92ac86dbc221645ce3df2007c6a20652"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed23/metrics.csv",
+    "bytes": 2439,
+    "sha256": "cf7f2c693a6b519e6f88bb4dcdf7353706ffc623781c91e74af07b34b8a79f57"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed23/predictions.parquet",
+    "bytes": 945490,
+    "sha256": "9e9c0288c8bd2af5cb7130296324b5c16461e22ae0ddbe45e7a4431ff1cb12f8"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed23/witness.json",
+    "bytes": 528,
+    "sha256": "2a44f98a1cec2ffd6cfbc87920fe59189f11949ef6f11e747597d43e1408eaa8"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed37/metrics.csv",
+    "bytes": 2442,
+    "sha256": "b076b5c603e35e262ee2817ce28152e37728a9e9054b3c58e21756757705a196"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed37/predictions.parquet",
+    "bytes": 944948,
+    "sha256": "8fa0d65bf214a3881093d4648b3a1e44c07fdc36cf0a08020e2b60fe9ca0e302"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold2_seed37/witness.json",
+    "bytes": 528,
+    "sha256": "6c1a76852b74642b15bff9613743a5fc33e909c92b1c99d9529bb6d6bcfb7bbc"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed11/metrics.csv",
+    "bytes": 2443,
+    "sha256": "ab72707608776d0c128c67bf1a4841051b7ca0ccbc396cb05e5ef0c1eba12dda"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed11/predictions.parquet",
+    "bytes": 935233,
+    "sha256": "e10b1f7445350619e86dde4a333c3b5dc207640d3a91d1b02b98c8c2ea79054c"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed11/witness.json",
+    "bytes": 528,
+    "sha256": "bb8525618ef7081cd520a4f270b002b51897448970cb3e533c2a81d1b8510a1d"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed23/metrics.csv",
+    "bytes": 2393,
+    "sha256": "296d06193b8e0fe35c7cbc2a606149bb259e214d1271846f59d2f750f35be9a7"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed23/predictions.parquet",
+    "bytes": 935328,
+    "sha256": "0fa73baf7becc79b2dfa2c6164a40c4ebd8080b8fc4994cb0929a830b7fe8c04"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed23/witness.json",
+    "bytes": 528,
+    "sha256": "5d42f5d8b8aa14479dd160aea51eedbe30051d79e59e39624794b02f4fc04e5f"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed37/metrics.csv",
+    "bytes": 2428,
+    "sha256": "fe1f5facc26754aace8ac7cd549eaf4eb12e880d73d5cfe990e1e10f766bd732"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed37/predictions.parquet",
+    "bytes": 935318,
+    "sha256": "82a9dcb49cd647297c1bafb74a54d0ae2a1a128ba53651fbc383cf843543d94d"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold3_seed37/witness.json",
+    "bytes": 528,
+    "sha256": "a51247c7eeb420183695d844951413abe1dbce5c7da791236733f7fb0b8cc59c"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed11/metrics.csv",
+    "bytes": 2394,
+    "sha256": "4b2556ecac6ca850ad8234099ba24f7adce28f28acbb00e4bb8ec6343ad0c5c3"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed11/predictions.parquet",
+    "bytes": 933843,
+    "sha256": "0e13452b03335470e8e6deeb7a57c382f004d1bddff7c5ebfd380672092cfb8d"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed11/witness.json",
+    "bytes": 527,
+    "sha256": "8fd3075967f1f300b4add24c6e118f0f93140118462c224aea4a57343dd3766b"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed23/metrics.csv",
+    "bytes": 2402,
+    "sha256": "b2f227b50d47283419127fb7f334fc7271aa703d0bbd0735bfd0d28e0ff20cb7"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed23/predictions.parquet",
+    "bytes": 933891,
+    "sha256": "8e359b59d2011fcf7688e242c0bfd18d9add53b2e42f90baac453f430aec9117"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed23/witness.json",
+    "bytes": 527,
+    "sha256": "ebbf3173981ca92b11b489477a76eedfbd4533a0f64820534e440de38b23a755"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed37/metrics.csv",
+    "bytes": 2397,
+    "sha256": "3e883989153c38169ef69b0a2eb2461f254314440f41b9a857fb7ccff7985fc9"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed37/predictions.parquet",
+    "bytes": 934010,
+    "sha256": "7a97a0e1a53455cbf852351ff1558eb64d8e55660cf74643f20588ee43d4e7cc"
+  },
+  {
+    "file": "results/noise_q995/chemistry/fold4_seed37/witness.json",
+    "bytes": 527,
+    "sha256": "e4656cc99b654d6e45581101c0e7ceb7329e7655d4dfea80177f101391ab1269"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed11/metrics.csv",
+    "bytes": 1420,
+    "sha256": "5e45b300da696159ae77a664cd1d58c172cf6a08cb205d8d64cf3bdf2d46c927"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed11/predictions.parquet",
+    "bytes": 905128,
+    "sha256": "c56fc1b56d6bcbb48470e9f8d2a8ad7514cd4f33b461ecdf8aca97137c74f9a9"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed11/witness.json",
+    "bytes": 463,
+    "sha256": "aa6bfe2ae864b85dfbb8d179fa790c1727ef7a8a210ebf93b97c04ea47d4607f"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed23/metrics.csv",
+    "bytes": 1420,
+    "sha256": "aec4110cb7a8504d07c712edf3af3a98fe2f8ac27777004ebacf4bc914f13397"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed23/predictions.parquet",
+    "bytes": 905245,
+    "sha256": "2f9954bb116d73d3e837fd94d717f390c1d5ca28f416af4d8363a1aa1f83aa9f"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed23/witness.json",
+    "bytes": 463,
+    "sha256": "29c70fa79835adabb688b06d2b4f75e3b2f1dc579698eface00ab0efafbd0fb0"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed37/metrics.csv",
+    "bytes": 1636,
+    "sha256": "e1189a2ffb95dbb2f2f6deb2ee03b98fc9a171dddbf89502c035221bf7e84f3d"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed37/predictions.parquet",
+    "bytes": 904994,
+    "sha256": "0eddafeed3ca6123e0d9e6d0e0ae2cd5693ff131f720df9ad38e02695ff5ddb3"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold0_seed37/witness.json",
+    "bytes": 463,
+    "sha256": "2f43cb4ddc213fd7157a7f26fa0b1abf3346e9d2a1540abd3a2b87c2eb055f7b"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed11/metrics.csv",
+    "bytes": 1472,
+    "sha256": "009c66908f311722d791f151fbfab99a2b243b9a292aa8238deddb07e0176bcf"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed11/predictions.parquet",
+    "bytes": 892819,
+    "sha256": "fbb17ff26aa2c792e430a9238128d388c2b17fbc44332bece9ed4e7bb65fa5ca"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed11/witness.json",
+    "bytes": 471,
+    "sha256": "f4ef1a4aa54cfacd5d7bcbf22cbd27db2defa4d1b48a2ebdec52120d36e5bd0a"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed23/metrics.csv",
+    "bytes": 1469,
+    "sha256": "8debc0a2a4dba57ea509f79e3aa90f2db8f82f88c3a6783d737a1da58c21c1f2"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed23/predictions.parquet",
+    "bytes": 892903,
+    "sha256": "7b60c8364b5babaf9497f1e5f960d6ba815ceb414f9b987603c9448e4853ed0d"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed23/witness.json",
+    "bytes": 471,
+    "sha256": "6b3130b1655d25a0a09ab4fbab13ef9126290e080f96c45636feb3083e8a5392"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed37/metrics.csv",
+    "bytes": 1669,
+    "sha256": "8883f8ac45ff7e04ccaae8e6e658743f213c01bf8d392da4b7f769fc67ba43e6"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed37/predictions.parquet",
+    "bytes": 892828,
+    "sha256": "3e592577eab2669caf3763607e5dc5f68168bcae6b1c04765e3a660eb7fe50ce"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold1_seed37/witness.json",
+    "bytes": 471,
+    "sha256": "80cdf340d4773d4741cdd30f4918bc205f6c240a1ae20cc7d09319ea6ceadc67"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed11/metrics.csv",
+    "bytes": 1425,
+    "sha256": "9ad6c102def46cfe7b0ba28dbe976aeceee6221ed3f89bb9f716493e8ef7d252"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed11/predictions.parquet",
+    "bytes": 911782,
+    "sha256": "ee3c5953915293475d18a4b0418197a448724d9a6a9656978387c1afed31a353"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed11/witness.json",
+    "bytes": 471,
+    "sha256": "c70ec6b5b515d8d5a606fdbb8c597854845e1038d1875bbd9410648318cf6c4a"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed23/metrics.csv",
+    "bytes": 1423,
+    "sha256": "ff64a63123ee0e303eac6439cbe7d3c1cad29d969d102e63033aee349ba8afb0"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed23/predictions.parquet",
+    "bytes": 911498,
+    "sha256": "59c1b8fd6dff4f37b6cbd280e48240f26c44292ce67b9718b77c3d68fce6c071"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed23/witness.json",
+    "bytes": 471,
+    "sha256": "be51959d6a5d68d29dc8814c5fdd1d536ca5501665fcc94ebd9ba90d594d98c9"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed37/metrics.csv",
+    "bytes": 1657,
+    "sha256": "df271d88095b46f6aff732d769f2e8114e98d32e6a2a186272c5bb49949a557c"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed37/predictions.parquet",
+    "bytes": 911614,
+    "sha256": "ed25f20503c092f79a2755957a87551f60009a93feb2ba8a9c5238be896201ac"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold2_seed37/witness.json",
+    "bytes": 471,
+    "sha256": "b2f926e543857088671e7154bcf35862c199f0633e3454e41be77bda9be584f6"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed11/metrics.csv",
+    "bytes": 1428,
+    "sha256": "40356492ff7d8f673bc5c20641deebdf027ca90c05b4701a37b3bed05126c644"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed11/predictions.parquet",
+    "bytes": 904455,
+    "sha256": "73baa8bbcf8bce763aeb2f421101f241172d3d6c58bfc19219eb3c2c12f48d95"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed11/witness.json",
+    "bytes": 459,
+    "sha256": "e47f1937a9f3f4a5323d4cbfe902044b8a34f149fbe7fd4b906b5b4aa25392a1"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed23/metrics.csv",
+    "bytes": 1446,
+    "sha256": "b4c34049ba8bf1a9700e7401b5a6ff67227a30cb97d7623e8bad66167d70ae1d"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed23/predictions.parquet",
+    "bytes": 904457,
+    "sha256": "cbef9b7a74c38fd227fefa6aa980bb236eac302fc6b14b6c133892cc1a6f3a07"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed23/witness.json",
+    "bytes": 459,
+    "sha256": "cabcce1efa088d30aa88fce27790d9e1549f0f8901a6c744ffcb5f8fc62a4108"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed37/metrics.csv",
+    "bytes": 1638,
+    "sha256": "124e07c27e596a12c287c04973bc523983358cf3bfa89f9229761bf6e07d06dc"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed37/predictions.parquet",
+    "bytes": 904478,
+    "sha256": "de542102ef556a7b59dac323f5b068c03678325dd41c6fa682b9c7f9c5f41098"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold3_seed37/witness.json",
+    "bytes": 459,
+    "sha256": "efa87100ae715dad6e5e3ab3da5eb2831983b4c1e10fe30eb6e4007a37edc241"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed11/metrics.csv",
+    "bytes": 1460,
+    "sha256": "64e27a4bfd400dbea23dcc59329c94cd837d6bef277c0748f22127010919fee3"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed11/predictions.parquet",
+    "bytes": 902537,
+    "sha256": "a738dcc0956e778e5f2e5d1eadb54522db7968598da7e27f6c334cc56591d172"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed11/witness.json",
+    "bytes": 463,
+    "sha256": "c6e1d635ad52d5a71d0dc963d8d61486f8421e9631e17815b8dc017d68d29559"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed23/metrics.csv",
+    "bytes": 1683,
+    "sha256": "a4aa4da40ee99aaa8634bf3e0bb7c22b69b3420de6a9ce36bc069147bf25a0ff"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed23/predictions.parquet",
+    "bytes": 902510,
+    "sha256": "bb1cb18e8a2b6d88ee9f0c4ae0117b66af9d9f007bfcb994a13f6f478f06983f"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed23/witness.json",
+    "bytes": 463,
+    "sha256": "7729054d99a725fac4606b788fdff45a9db43cbfddca475a3259c6b0f7291458"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed37/metrics.csv",
+    "bytes": 1665,
+    "sha256": "eec2be57a2e3652fea62e0c801adb45fce5bce04bccf2b11f2afddb7ea390dd3"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed37/predictions.parquet",
+    "bytes": 902602,
+    "sha256": "ec072122da4f12d491e1b16e177a42c7f89658a11a50e4ac88dc2493d61410a7"
+  },
+  {
+    "file": "results/original_direct/chemistry/fold4_seed37/witness.json",
+    "bytes": 463,
+    "sha256": "9b900ebabd11d88f013401315c34e1eabfec736d74f928cfebaa824f1ed1c351"
+  },
+  {
+    "file": "results/original_direct/chemistry_family/fold0_seed11/metrics.csv",
+    "bytes": 770,
+    "sha256": "c7e5fcf05319fa18e414e38ab45e9bcd9639c46c2115debfd1ade79aa858de9e"
+  },
+  {
+    "file": "results/original_direct/chemistry_family/fold0_seed11/predictions.parquet",
+    "bytes": 104154,
+    "sha256": "3984cc91b9c053abfc8dcd7141e597b1243b0ffd37fc0829f15f2edbb3c12ce1"
+  },
+  {
+    "file": "results/original_direct/chemistry_family/fold0_seed11/witness.json",
+    "bytes": 469,
+    "sha256": "687f0c90d33ff15b3cd965109fb458aec5cf958765e7b431e0fe7ad7b9edd336"
+  },
+  {
+    "file": "results/original_direct/chemistry_family_esm/fold0_seed11/metrics.csv",
+    "bytes": 1003,
+    "sha256": "2cdf34bc6bc7924fc2291c402e79b96176e8f77e0f550b51e527725e1017775b"
+  },
+  {
+    "file": "results/original_direct/chemistry_family_esm/fold0_seed11/predictions.parquet",
+    "bytes": 68045,
+    "sha256": "890011a109e94533253b562e2a20abca0eb564dc16b1ad0bf8a717b9e06f76ea"
+  },
+  {
+    "file": "results/original_direct/chemistry_family_esm/fold0_seed11/witness.json",
+    "bytes": 469,
+    "sha256": "8ae801b9d0d1535dcc245146ab93fce38428ca71e5ea3f2223f56afed7315d30"
+  },
+  {
+    "file": "results/paired_statistics/internal_15_paired_runs.csv",
+    "bytes": 1044,
+    "sha256": "0b9aafad517fcae0271afd3b85a21177871baf4a0a2f80f78cd81f1d4ad29e04"
+  },
+  {
+    "file": "results/paired_statistics/paired_block_bootstrap.csv",
+    "bytes": 2709,
+    "sha256": "6757339608f6c6f08ff86ac7da06b1d6ab967f75dc91a3a64b5566e06189208e"
+  },
+  {
+    "file": "results/paired_statistics/witness.json",
+    "bytes": 6435,
+    "sha256": "b59fdffca97da97c093d858f17fa7269db5426c614d22d218bcde01d908ad9ea"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed11/metrics.csv",
+    "bytes": 2386,
+    "sha256": "2a93d154115347174901d7cf2a0243e1b11be0abdc6fc5c04db75fe003fb877b"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed11/predictions.parquet",
+    "bytes": 933502,
+    "sha256": "fc9f11614b3b715dd3d0393f181563611d3182e486a9987636f540f9922cfe1b"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed11/witness.json",
+    "bytes": 468,
+    "sha256": "0c39c52c39a5316d64f850e291376f207bbc112c201645fb1d506bdff5c44913"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed23/metrics.csv",
+    "bytes": 2384,
+    "sha256": "d5ad46215be20b669edd4749a1514c5fe2608cc1344486b91f2f55e7ed8503e6"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed23/predictions.parquet",
+    "bytes": 933455,
+    "sha256": "9ef3b5c0a1f0603c4b4bc17690a7d2f9954d0aca7353af980ed4c1f65a9776f2"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed23/witness.json",
+    "bytes": 468,
+    "sha256": "c3b55182499403d2cde88890061f17b2419bef3a98735e7985ca87f44ec4bd3d"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed37/metrics.csv",
+    "bytes": 2395,
+    "sha256": "f400858a38145fc0b550998bcf6babb9d9787c5aa90ad260e1937ae837571658"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed37/predictions.parquet",
+    "bytes": 933487,
+    "sha256": "550bb3d49172d2e8bb6c32f950d8a0333d04df28f8e799a5e2044279020ee41f"
+  },
+  {
+    "file": "results/previous/chemistry/fold0_seed37/witness.json",
+    "bytes": 468,
+    "sha256": "0780ec831e44d18307b84ff3d31d6716825cefde73c39199d78941cf51b69a34"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed11/metrics.csv",
+    "bytes": 2396,
+    "sha256": "753790ee4f75c7283766a38f4c0d85bed9375b35e81c6cca748885813d7fa441"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed11/predictions.parquet",
+    "bytes": 919882,
+    "sha256": "196562d3a299a680eff52bf0ba22e155debcd965f13fda1d3d56aad04a08a2ae"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed11/witness.json",
+    "bytes": 476,
+    "sha256": "998a63589433cb4ef25bb549b93743ea7950a0b5960662c228547e23bfb3f769"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed23/metrics.csv",
+    "bytes": 2407,
+    "sha256": "76c7f99bfe68d1af50c4fcea8f8edca66ef1a0226461702725b15b96027479f6"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed23/predictions.parquet",
+    "bytes": 919480,
+    "sha256": "ea635d57ab94bfb27cd42c1c62f4a9757dcd5aa02629c114bb750e993b9d8dab"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed23/witness.json",
+    "bytes": 476,
+    "sha256": "73ead60e0ad1251ad8a71c52824c6c145a0a4ced60de523a686acd35c04362ef"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed37/metrics.csv",
+    "bytes": 2389,
+    "sha256": "be080f00ca1f33847aa343a044ee4c8a62bedea16aee5f66496798710d650fe8"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed37/predictions.parquet",
+    "bytes": 919670,
+    "sha256": "65add1189668b3a6106376b539799c0ce81098bdc3d44c668e0a4e38af245ebe"
+  },
+  {
+    "file": "results/previous/chemistry/fold1_seed37/witness.json",
+    "bytes": 476,
+    "sha256": "d18c2ee19ab56d2437487ee5d99e0dcb2bc9e4f646a4ad3b80a73865da19687e"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed11/metrics.csv",
+    "bytes": 2403,
+    "sha256": "b7678e6e407c4c125b8a88dd88d9fba8e6327f329d94f622f14b35f4ea5c8608"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed11/predictions.parquet",
+    "bytes": 938835,
+    "sha256": "cecbcf6163a8f4df9e67996a33d3ff299eedfc11beceb876a383e13c12bd0406"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed11/witness.json",
+    "bytes": 476,
+    "sha256": "adbfa109e07c3df9ba72b626a78e9bddbc16ed4b03dbbb998bb5660098df0dd1"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed23/metrics.csv",
+    "bytes": 2398,
+    "sha256": "a0400af63c81731b55a0961724837c2f88e711325176523c43e5dd6de5d5626b"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed23/predictions.parquet",
+    "bytes": 938702,
+    "sha256": "9f4ff7b37078e7c773816d3a38e6d7f3300e4c6906950e3eb0a89d5fbb67851f"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed23/witness.json",
+    "bytes": 476,
+    "sha256": "130b460d9024ee428339d7f3fc926518de8e1a7336db794cfebacfd3f97e22fa"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed37/metrics.csv",
+    "bytes": 2394,
+    "sha256": "bf32925282062550698a7a3e1deb72c15a737dfea1b2f28d7d442c0955f3e06f"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed37/predictions.parquet",
+    "bytes": 938711,
+    "sha256": "f061ccd7c0dc2a393307b0bcdcbe01c8611d69b55b7e7dfc7d10440e4d67042d"
+  },
+  {
+    "file": "results/previous/chemistry/fold2_seed37/witness.json",
+    "bytes": 476,
+    "sha256": "ca640c9655a849de2bd3f6c9a8ea5ddbc10a32dd128b70f43d62122cedac26f9"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed11/metrics.csv",
+    "bytes": 2394,
+    "sha256": "014229657014b4a3ebbf9b930352c6d32f5a887a6ba7c41715d0b4a687c79bf1"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed11/predictions.parquet",
+    "bytes": 932008,
+    "sha256": "b356817167100862c87102a089a061b2ae3b44a367837790cec4608ba8238f0a"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed11/witness.json",
+    "bytes": 469,
+    "sha256": "5e048f008c309d8807bc59d735eff54bde78df8a2d21400df2bee71d6d2c1273"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed23/metrics.csv",
+    "bytes": 2403,
+    "sha256": "91b8c7aaf9f81f2e4420fb451841d1a451fe26d44344d4bf2b7fbb41904960f4"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed23/predictions.parquet",
+    "bytes": 931925,
+    "sha256": "7105588fd4e883e0984b532f376f36a7145d55ebda3879e9f0ce83fbb89bf956"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed23/witness.json",
+    "bytes": 469,
+    "sha256": "248e2fa4ee3ee7af6ed3cc971ab1a69f4987bf75895bdab24797c50ae128727d"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed37/metrics.csv",
+    "bytes": 2395,
+    "sha256": "ad7dd0462fc2364196346e9eb67b873dcb4a09392215ecb559f1db09a9f629d4"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed37/predictions.parquet",
+    "bytes": 931954,
+    "sha256": "23939be30dd2217f845dfb19e918ffa8d89a56d7f80e4007e4a752b618be9eb4"
+  },
+  {
+    "file": "results/previous/chemistry/fold3_seed37/witness.json",
+    "bytes": 469,
+    "sha256": "ebd65c34db763f838a7ff4468e56156d35d666580481086bf9ddf57034e66292"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed11/metrics.csv",
+    "bytes": 2363,
+    "sha256": "b3c2a1cdd188996a818b8d65f348dd34ad0b8e3d96b8bf61611ab0db7674d849"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed11/predictions.parquet",
+    "bytes": 930530,
+    "sha256": "376d638033199c388536aef910288dbfc7415a9063fc628ffc59354b5d8d8de8"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed11/witness.json",
+    "bytes": 468,
+    "sha256": "fdc249361d80061a1963a1bc077592da6d6ee8ba4361f6fd83022540cbc59a35"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed23/metrics.csv",
+    "bytes": 2363,
+    "sha256": "aa9486cd5b6a68286156745910cc6a049e761431421a9d1ab185da4325a7d73e"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed23/predictions.parquet",
+    "bytes": 930571,
+    "sha256": "0444fe64993c5d8540967126212e8b4dce0cf72d9a2734f9133c4fff20eb7006"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed23/witness.json",
+    "bytes": 468,
+    "sha256": "c56ba283780d4b971af92404786037730120c3dcd388e6e281a38417846b1e89"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed37/metrics.csv",
+    "bytes": 2381,
+    "sha256": "e706ff8cb61042ea2ed3c97ddaec05da392b727ef100dda891195522e79323c9"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed37/predictions.parquet",
+    "bytes": 928060,
+    "sha256": "c55605a82c2318b7743b87df2e34f1f31797d6f02126884477008d46d86ff4dc"
+  },
+  {
+    "file": "results/previous/chemistry/fold4_seed37/witness.json",
+    "bytes": 468,
+    "sha256": "28c2eec6fe882c8d5907f7b008fbf1fbd68673982f14f7547416fdb5ce4dbffe"
+  },
+  {
+    "file": "results/previous/temporal/seed11/metrics.csv",
+    "bytes": 2372,
+    "sha256": "065805c2f98c63f4f19e9b2e0a754b7b1fd92affa3aa45df1ebdc2e472053792"
+  },
+  {
+    "file": "results/previous/temporal/seed11/predictions.parquet",
+    "bytes": 200868,
+    "sha256": "8e8fc60c06e629129aeca3cac2551a125a9a84aeb53aa7cb6e9f1fe7dab09d09"
+  },
+  {
+    "file": "results/previous/temporal/seed11/witness.json",
+    "bytes": 473,
+    "sha256": "c0b672ddd92d31789c154a5a362dc27f7bd011c1db4633d0a7eac95daab3b303"
+  },
+  {
+    "file": "results/previous/temporal/seed23/metrics.csv",
+    "bytes": 2278,
+    "sha256": "b8c8ac632d0d747ff315d0761590f8e1587feac592c45d3892b3211764b0067a"
+  },
+  {
+    "file": "results/previous/temporal/seed23/predictions.parquet",
+    "bytes": 238976,
+    "sha256": "d0cf6d3badf259a0b00aed2c2828887cb796cbdd9512fa0a52ed8ace4ff51df9"
+  },
+  {
+    "file": "results/previous/temporal/seed23/witness.json",
+    "bytes": 463,
+    "sha256": "2d8e1ecb6180263d7cf659a9930b227e2e4edeaed698d769d1309c4501d5a2fa"
+  },
+  {
+    "file": "results/previous/temporal/seed37/metrics.csv",
+    "bytes": 2398,
+    "sha256": "acd2b721123f65d2ba0eb1bd6bf07ff1483c6a465c39388483b7ef380e659a74"
+  },
+  {
+    "file": "results/previous/temporal/seed37/predictions.parquet",
+    "bytes": 179153,
+    "sha256": "4a62a7ec9ffc0a6c0eaefcf89673f841afb116556d70bfba34ce05bef00f1d98"
+  },
+  {
+    "file": "results/previous/temporal/seed37/witness.json",
+    "bytes": 473,
+    "sha256": "07d7cf6525d95e0f5a940882eb6cae391811c2b86949f2a952e10016715f9c52"
+  },
+  {
+    "file": "results/previous/temporal/seed53/metrics.csv",
+    "bytes": 2382,
+    "sha256": "3f66a240bcbd73770f1decacac680200f5f49fd4c638578dc77d253d2e4f14c7"
+  },
+  {
+    "file": "results/previous/temporal/seed53/predictions.parquet",
+    "bytes": 237404,
+    "sha256": "f3b6f1df8e26c9ae86de6a195315c94b2a2361011b706e8a98138464f09dc766"
+  },
+  {
+    "file": "results/previous/temporal/seed53/witness.json",
+    "bytes": 473,
+    "sha256": "cb32939682bf391b194ee05a8cb9d782603837a60ac67b5f49d5031286406896"
+  },
+  {
+    "file": "results/previous/temporal/seed71/metrics.csv",
+    "bytes": 2352,
+    "sha256": "5ecbd7138173d41d4ef9de19cc8275e7636bad1a7400a729872231769470b85c"
+  },
+  {
+    "file": "results/previous/temporal/seed71/predictions.parquet",
+    "bytes": 194881,
+    "sha256": "7e8ed12eb9b68915d45d3426d004702ece3143a6ebddd48083e992093f9688d3"
+  },
+  {
+    "file": "results/previous/temporal/seed71/witness.json",
+    "bytes": 473,
+    "sha256": "41733242c54035993539170d7fa31fe8c48ea0e04bc228939f16769f9a831f01"
+  },
+  {
+    "file": "results/robustness/chemical_reuse_strata.csv",
+    "bytes": 1820,
+    "sha256": "e97ba246751bc5145670c7c3968cbd3b39f49a299458c8bf26f43eb3938129a4"
+  },
+  {
+    "file": "results/robustness/document_concentration.csv",
+    "bytes": 12004,
+    "sha256": "459f3d31addc96cb2242f52baf8446c4447e5e6fa453842b978ca2e989e77080"
+  },
+  {
+    "file": "results/robustness/noise_quantile_endpoint_heterogeneity.csv",
+    "bytes": 3247,
+    "sha256": "51cd33d8f808341df4de6585158138e8563b0f29f183756c85d9174c435b2584"
+  },
+  {
+    "file": "results/robustness/noise_quantile_run_metrics.csv",
+    "bytes": 3660,
+    "sha256": "39babc5b1b95cef7287fcaa1278630ed2a4fffedce544014f9899460e5d3a8a0"
+  },
+  {
+    "file": "results/robustness/noise_quantile_summary.csv",
+    "bytes": 398,
+    "sha256": "fc14bb8291bbb1389fdf1e1e285c853a81092eb578d87746e01a7707bab7ff68"
+  },
+  {
+    "file": "results/robustness/oof_predictions_with_reuse.parquet",
+    "bytes": 3856447,
+    "sha256": "58d5b1651ebe175de127c61a4485408e916e72fbed5f97fb51bc4c6114c2e659"
+  },
+  {
+    "file": "results/robustness/series_concentration.csv",
+    "bytes": 2918756,
+    "sha256": "6c03d6422cb9d0404cb0f41d4f7b1b8bfe9fff3e5b50700ddf03775eb594ccc5"
+  },
+  {
+    "file": "results/robustness/witness.json",
+    "bytes": 1832,
+    "sha256": "0c36aaa7ce4d8120f85c35c379933ab10feb27ead55428d3dcae5bafb504222b"
+  }
+]

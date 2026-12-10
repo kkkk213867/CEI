@@ -1,0 +1,58 @@
+{
+  "exact_reuse_definition": "number of distinct test-cycle corner SMILES present in the actual training partition",
+  "fixed_seeds": [
+    11,
+    23,
+    37
+  ],
+  "noise_summary": [
+    {
+      "average_precision_mean": 0.20655556200456374,
+      "average_precision_std": 0.019110020685479834,
+      "enrichment_top_1pct_mean": 18.950163526084335,
+      "noise_quantile": "q95",
+      "roc_auc_mean": 0.8839868689260675,
+      "runs": 15,
+      "test_positives_mean": 362.6
+    },
+    {
+      "average_precision_mean": 0.2047752080031162,
+      "average_precision_std": 0.01801859171055734,
+      "enrichment_top_1pct_mean": 18.840870870654044,
+      "noise_quantile": "q99",
+      "roc_auc_mean": 0.8838561465695862,
+      "runs": 15,
+      "test_positives_mean": 361.8
+    },
+    {
+      "average_precision_mean": 0.2296282057820679,
+      "average_precision_std": 0.020666385301698058,
+      "enrichment_top_1pct_mean": 26.625023234631733,
+      "noise_quantile": "q99.5",
+      "roc_auc_mean": 0.9123069528385389,
+      "runs": 15,
+      "test_positives_mean": 253.8
+    }
+  ],
+  "similarity_definition": "minimum across four corners of each corner's maximum Morgan-r2 Tanimoto to a training molecule",
+  "source_concentration": {
+    "documents": 161,
+    "max_abs_document_gain_influence": 0.0011281533355026463,
+    "overall_delta_ap": 0.004200801922804032,
+    "overall_direct_ap": 0.2013369584396496,
+    "overall_final_ap": 0.20553776036245364,
+    "positive_share_top_documents": {
+      "1": 0.13432835820895522,
+      "10": 0.5174129353233831,
+      "5": 0.36263128800442235
+    },
+    "positive_share_top_series": {
+      "1": 0.006633499170812604,
+      "10": 0.053620784964068545,
+      "5": 0.03150912106135987
+    },
+    "series": 37866
+  },
+  "status": "complete",
+  "thresholds_train_partition_only": true
+}

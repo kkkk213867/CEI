@@ -1,0 +1,26 @@
+{
+  "best_model": "pair_edit_logodds_quantile",
+  "chemistry_features": [
+    108842,
+    8324
+  ],
+  "fold": 1,
+  "full_features": [
+    108842,
+    10185
+  ],
+  "noise_quantile": 0.95,
+  "noise_threshold_source_rows": 58380,
+  "protocol": "chemistry",
+  "seed": 23,
+  "test_positives": 354,
+  "test_rows": 21465,
+  "train_positives": 1097,
+  "train_rows": 65318,
+  "training_only_noise_threshold": {
+    "IC50": 0.3801264190999993,
+    "Ki": 0.33993460199999936
+  },
+  "validation_positives": 362,
+  "validation_rows": 22059
+}

@@ -1,0 +1,3 @@
+model,average_precision,roc_auc,enrichment_top_1pct
+GraphCliff-Regression,0.014208205451190888,0.4424279522750832,0.0
+GraphCliff-Direct,0.08521864147106581,0.8260315948397045,9.128751944750123

@@ -1,0 +1,25 @@
+{
+  "best_model": "direct_symmetric_full",
+  "chemistry_features": [
+    108842,
+    1044
+  ],
+  "fold": 2,
+  "full_features": [
+    108842,
+    2905
+  ],
+  "protocol": "chemistry",
+  "q99_source_rows": 58314,
+  "seed": 11,
+  "test_positives": 362,
+  "test_rows": 22059,
+  "train_positives": 1068,
+  "train_rows": 65033,
+  "training_only_q99": {
+    "IC50": 1.010104983270001,
+    "Ki": 1.0256009297200004
+  },
+  "validation_positives": 378,
+  "validation_rows": 21750
+}

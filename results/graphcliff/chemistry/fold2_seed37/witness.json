@@ -1,0 +1,38 @@
+{
+  "batch_size": 3072,
+  "direct_feature_width": 4017,
+  "early_stopping_patience": 10,
+  "fold": 2,
+  "graphcliff_embedding_width": 512,
+  "hidden_size": 256,
+  "maximum_epochs": 60,
+  "metrics": [
+    {
+      "average_precision": 0.02083900247408923,
+      "enrichment_top_1pct": 1.378653033674158,
+      "model": "GraphCliff-Regression",
+      "roc_auc": 0.49302879920512477
+    },
+    {
+      "average_precision": 0.0957889450324989,
+      "enrichment_top_1pct": 11.029224269393264,
+      "model": "GraphCliff-Direct",
+      "roc_auc": 0.8430170986288554
+    }
+  ],
+  "noise_quantile": 0.99,
+  "official_graphcliff_commit": "d18857db0303346c0be715a56febf71da1768592",
+  "protocol": "chemistry",
+  "released_pretrained_weights_used": false,
+  "seed": 37,
+  "status": "complete",
+  "test_pairs": 22059,
+  "train_activity_observations": 33933,
+  "train_pairs": 65033,
+  "training_only_thresholds": {
+    "IC50": 1.010104983270001,
+    "Ki": 1.0256009297200004
+  },
+  "valid_activity_observations": 25849,
+  "valid_pairs": 21750
+}

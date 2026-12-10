@@ -1,0 +1,20 @@
+{
+  "chemistries": 48246,
+  "documents": 161,
+  "endpoints": {
+    "IC50": 111201,
+    "Ki": 28802
+  },
+  "families": 32,
+  "protocol_min_test_rows": {
+    "chemistry": 27665,
+    "chemistry_family": 4148,
+    "chemistry_family_document": 864,
+    "chemistry_target": 5468,
+    "document": 27998,
+    "family": 21270,
+    "target": 27999
+  },
+  "rows": 140003,
+  "targets": 167
+}

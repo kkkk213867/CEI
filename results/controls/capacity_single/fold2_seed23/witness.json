@@ -1,0 +1,26 @@
+{
+  "best_model": "direct_chemistry",
+  "chemistry_features": [
+    108842,
+    8324
+  ],
+  "fold": 2,
+  "full_features": [
+    108842,
+    10185
+  ],
+  "noise_quantile": 0.99,
+  "noise_threshold_source_rows": 58314,
+  "protocol": "chemistry",
+  "seed": 23,
+  "test_positives": 362,
+  "test_rows": 22059,
+  "train_positives": 1068,
+  "train_rows": 65033,
+  "training_only_noise_threshold": {
+    "IC50": 1.010104983270001,
+    "Ki": 1.0256009297200004
+  },
+  "validation_positives": 378,
+  "validation_rows": 21750
+}

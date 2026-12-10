@@ -1,0 +1,9 @@
+# Install in a separate Python 3.13 environment; use an appropriate PyTorch wheel.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+rdkit==2026.3.5
+pyarrow==25.0.0
+torch==2.13.0
+torch-geometric==2.7.0
